@@ -101,6 +101,14 @@ Claude Opus was told only that other dictionaries disagree, not what they say. I
 
 Instructions: [prompt](prompts/second-look.md), used with the first reader's details.
 
+### Step 5: a review of fixes turned down
+
+The rule turns a fix down if a single other dictionary has the old pronunciation, or if the second reader thinks both are heard. That left mistakes in ordinary words: `triage` was still "TRY-ij".
+
+So one session of Claude Opus went through 509 of the fixes turned down, for 498 words: those that seemed to be ordinary words, though many turned out to be names. It could look words up, but decided most from its own knowledge. It put first what most Americans say, kept the old pronunciation after it if people say it, removed an alternate only if nobody does, and left doubtful words alone. In some cases it corrected the proposed fix.
+
+It changed 408 of the 498 words, and 6 related ones, such as `outperforms` to match `outperformed`. All 414 are in [`review.tsv`](review.tsv) with the reason for each. Nothing else confirmed these decisions, and their accuracy was not measured.
+
 ## How accurate the AI fixes are
 
 **Are the replacements right?** This was measured on the first four batches, a random 4,852 words. It covers the fixes where the first reader was not guessing and the second said only the new one is right. They were judged by evidence neither reader had seen: the four dictionaries where they have the word, with the dictionary part of the rule switched off, and otherwise a web search for a random sample ([instructions](prompts/web-check.md)). The search was also done by an AI that wasn't told which pronunciation was old. There was evidence for 148 fixes:
@@ -119,7 +127,7 @@ Of the 8 not in the table, 4 have dictionaries listing both pronunciations and 4
 
 ## Known limits
 
-- The accuracy figures are for replacements in the read-through. Fixes that put a new pronunciation first, the second look (beyond its decoys), the rules and the hand fixes were not measured.
+- The accuracy figures are for replacements in the read-through. Fixes that put a new pronunciation first, the second look (beyond its decoys), the review, the rules and the hand fixes were not measured.
 - Of the 63 fixes looked up on the web, 19 had no good evidence, mostly rare surnames, and are left out of the figures. Some of the evidence was only for a related name or its language of origin. Related names, such as `angelini` and `angeloni`, count separately. So the true bounds are somewhat wider.
 - "Right" means the main sounds and stress match. Weak vowels and secondary stress are not judged.
 - The AI models learned from text that may include these dictionaries and CMUdict itself, so agreement is not fully independent.
@@ -137,15 +145,15 @@ Of the 8 not in the table, 4 have dictionaries listing both pronunciations and 4
 | `word` | The word |
 | `upstream` | Every pronunciation CMUdict lists, in order, separated by `\|` |
 | `corrected` | Every pronunciation listed here |
-| `reason` | What found the mistake: the rules by name, `hand`, `read-through` or `second look` |
+| `reason` | What found the mistake: the rules by name, `hand`, `read-through`, `second look` or `review` |
 | `note` | What was wrong: the rule, or the reason given for this word |
-| `confirmed by` | What supports the fix: `rule`, `hand`, or `second reader` and any dictionaries that have the new pronunciation |
+| `confirmed by` | What supports the fix: `rule`, `hand`, `review`, or `second reader` and any dictionaries that have the new pronunciation |
 
 Where a word has several reasons, they are in order, rules first.
 
 ### `not-accepted.tsv`
 
-[`not-accepted.tsv`](not-accepted.tsv) has the 3,409 proposed fixes that were not used: the 3,392 the rule turned down, 10 badly formed ones, 6 removals that depended on another fix that was turned down, and `fine`. Many are probably right, but not certain enough.
+[`not-accepted.tsv`](not-accepted.tsv) has the 2,991 proposed fixes that were not used, even after the review: 2,977 the rule turned down, 7 badly formed ones, 6 removals that depended on another fix that was turned down, and `fine`. Many are probably right, but not certain enough.
 
 | Column | What it is |
 | --- | --- |
@@ -173,4 +181,4 @@ Run them from an empty folder, in this order:
 4. `merge.py choices` writes the second reader's questions, using `fixes.py`. Have it answer them.
 5. `merge.py` applies the rule.
 6. `second_look.py write` writes the batches of the second look. Repeat steps 4 and 5 with `--dir second`.
-7. `compile.py hand.tsv corrections.tsv` joins everything into [the list of corrections](https://github.com/ptarjan/ingglish/blob/main/packages/dictionary/scripts/corrections.tsv), which `export-cmudict.ts` applies to CMUdict.
+7. `compile.py hand.tsv review.tsv corrections.tsv` joins everything into [the list of corrections](https://github.com/ptarjan/ingglish/blob/main/packages/dictionary/scripts/corrections.tsv), which `export-cmudict.ts` applies to CMUdict.
