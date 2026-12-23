@@ -26,7 +26,7 @@ The rules skip these words, which they would make worse: `avant-garde`, `cloggin
 
 ## 2. Words fixed by hand
 
-74 words, in [`hand.tsv`](hand.tsv) with the reason for each. The AI readers later changed seven of them further.
+75 words, in [`hand.tsv`](hand.tsv) with the reason for each. The AI readers later changed seven of them further.
 
 ## 3. Words fixed by AI readers
 
