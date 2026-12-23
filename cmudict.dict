@@ -1227,7 +1227,8 @@ administration's AE0 D M IH2 N IH0 S T R EY1 SH AH0 N Z
 administrations AE0 D M IH2 N IH0 S T R EY1 SH AH0 N Z
 administrations' AE0 D M IH2 N IH0 S T R EY1 SH AH0 N Z
 administrative AH0 D M IH1 N AH0 S T R EY2 T IH0 V
-administratively AE0 D M IH1 N AH0 S T R EY2 T IH0 V L IY0
+administratively AH0 D M IH1 N AH0 S T R EY2 T IH0 V L IY0
+administratively(2) AE0 D M IH1 N AH0 S T R EY2 T IH0 V L IY0
 administrator AH0 D M IH1 N AH0 S T R EY2 T ER0
 administrator's AE0 D M IH1 N IH0 S T R EY2 T ER0 Z
 administrators AE0 D M IH1 N IH0 S T R EY2 T ER0 Z
@@ -1261,7 +1262,8 @@ admit AH0 D M IH1 T
 admits AH0 D M IH1 T S
 admittance AH0 D M IH1 T AH0 N S
 admitted AH0 D M IH1 T IH0 D
-admittedly AE0 D M IH1 T IH0 D L IY0
+admittedly AH0 D M IH1 T IH0 D L IY0
+admittedly(2) AE0 D M IH1 T IH0 D L IY0
 admitting AE0 D M IH1 T IH0 NG
 admitting(2) AH0 D M IH1 T IH0 NG
 admonish AE0 D M AA1 N IH0 SH
@@ -1451,7 +1453,8 @@ advised AE0 D V AY1 Z D
 advised(2) AH0 D V AY1 Z D
 advisedly AE0 D V AY1 Z AH0 D L IY0
 advisedly(2) AH0 D V AY1 Z AH0 D L IY0
-advisement AH0 D V AY1 Z M AH0 N T
+advisement AE0 D V AY1 Z M AH0 N T
+advisement(2) AH0 D V AY1 Z M AH0 N T
 adviser AE0 D V AY1 Z ER0
 adviser's AH0 D V AY1 Z ER0 Z
 advisers AE0 D V AY1 Z ER0 Z
@@ -5133,7 +5136,8 @@ apprentice AH0 P R EH1 N T IH0 S
 apprentice(2) AH0 P R EH1 N T AH0 S
 apprenticed AH0 P R EH1 N T AH0 S T
 apprentices AH0 P R EH1 N T AH0 S IH0 Z
-apprenticeship AH0 P R EH1 N T AH0 S SH IH2 P
+apprenticeship AH0 P R EH1 N T IH0 S SH IH2 P
+apprenticeship(2) AH0 P R EH1 N T AH0 S SH IH2 P
 apprenticeships AH0 P R EH1 N T AH0 S SH IH2 P S
 apprise AH0 P R AY1 Z
 apprised AH0 P R AY1 Z D
@@ -7098,7 +7102,8 @@ automoviles AO2 T OW0 M OW0 V IY1 L EH0 Z
 auton AO1 T AH0 N
 autonomic AO2 T AH0 N AA1 M IH0 K
 autonomous AO0 T AA1 N AH0 M AH0 S
-autonomously AO2 T AA1 N OW0 M AH0 S L IY0
+autonomously AO2 T AA1 N AH0 M AH0 S L IY0
+autonomously(2) AO2 T AA1 N OW0 M AH0 S L IY0
 autonomy AO0 T AA1 N AH0 M IY0
 autonomy(2) AH0 T AA1 N AH0 M IY0
 autopacific AO2 T OW0 P AH0 S IH1 F IH0 K
@@ -11916,8 +11921,9 @@ biovest B AY1 OW0 V IH0 S T
 bip B IH1 P
 bipartisan B AY0 P AA1 R T IH0 Z AH0 N
 bipartisan(2) B AY0 P AA1 R T IH0 S AH0 N
-bipartisanship B AY0 P AA1 R T AH0 Z AH0 N SH IH2 P
-bipartisanship(2) B AY0 P AA1 R T AH0 S AH0 N SH IH2 P
+bipartisanship B AY0 P AA1 R T IH0 Z AH0 N SH IH2 P
+bipartisanship(2) B AY0 P AA1 R T AH0 Z AH0 N SH IH2 P
+bipartisanship(3) B AY0 P AA1 R T AH0 S AH0 N SH IH2 P
 biphenyl B AY0 F EH1 N AH0 L
 biphenyls B AY0 F EH1 N AH0 L Z
 biplane B AY1 P L EY2 N
@@ -12559,7 +12565,8 @@ blistering B L IH1 S T ER0 IH0 NG
 blisters B L IH1 S T ER0 Z
 blitch B L IH1 CH
 blithe B L AY1 DH
-blithely B L AY1 TH L IY0
+blithely B L AY1 DH L IY0
+blithely(2) B L AY1 TH L IY0
 blitstein B L IH1 T S T IY0 N
 blitstein(2) B L IH1 T S T AY0 N
 blitz B L IH1 T S
@@ -21961,7 +21968,8 @@ citizenry's S IH1 T IH0 Z AH0 N R IY0 Z
 citizens S IH1 T AH0 Z AH0 N Z
 citizens(2) S IH1 T IH0 Z AH0 N Z
 citizens' S IH1 T IH0 Z AH0 N Z
-citizenship S IH1 T IH0 Z AH0 N SH IH2 P
+citizenship S IH1 T AH0 Z AH0 N SH IH2 P
+citizenship(2) S IH1 T IH0 Z AH0 N SH IH2 P
 citrano CH IY0 T R AA1 N OW0
 citric S IH1 T R IH0 K
 citrin S IH1 T R IH0 N
@@ -23247,7 +23255,8 @@ coliform K OW1 L AH0 F AO2 R M
 coliform(2) K AO1 L AH0 F AO2 R M
 coliforms K OW1 L AH0 F AO2 R M Z
 coliforms(2) K AO1 L AH0 F AO2 R M Z
-colin K OW1 L IH0 N
+colin K AA1 L IH0 N
+colin(2) K OW1 L IH0 N
 colina K OW0 L IY1 N AH0
 colinas K OW0 L IY1 N AH0 S
 coline K OW0 L IY1 N IY0
@@ -24033,7 +24042,7 @@ comprehends K AA2 M P R IY0 HH EH1 N D Z
 comprehensibility K AA2 M P R IY0 HH EH2 N S AH0 B IH1 L AH0 T IY0
 comprehensible K AA2 M P R IY0 HH EH1 N S AH0 B AH0 L
 comprehension K AA2 M P R IY0 HH EH1 N SH AH0 N
-comprehensive K AA2 M P R IY0 HH EH1 N S IH0 V
+comprehensive K AA2 M P R IH0 HH EH1 N S IH0 V
 comprehensively K AA2 M P R IH0 HH EH1 N S IH0 V L IY0
 compress K AA1 M P R EH0 S
 compress(2) K AH0 M P R EH1 S
@@ -24243,7 +24252,7 @@ concourse K AA1 N K AO2 R S
 concourses K AA1 N K AO2 R S IH0 Z
 concrete K AH0 N K R IY1 T
 concrete(2) K AA1 N K R IY0 T
-concretely K AA1 N K R IY2 T L IY0
+concretely K AH0 N K R IY1 T L IY0
 concubinage K AA0 N K Y UW1 B AH0 N AH0 JH
 concubine K AA1 N K Y AH0 B AY2 N
 concubines K AA1 N K Y AH0 B AY2 N Z
@@ -24978,7 +24987,8 @@ contemporary K AH0 N T EH1 M P ER0 EH2 R IY0
 contempt K AH0 N T EH1 M P T
 contemptible K AH0 N T EH1 M P T AH0 B AH0 L
 contemptuous K AH0 N T EH1 M P CH UW0 AH0 S
-contemptuously K AH0 N T EH1 M P CH W AH0 S L IY0
+contemptuously K AH0 N T EH1 M P CH UW0 AH0 S L IY0
+contemptuously(2) K AH0 N T EH1 M P CH W AH0 S L IY0
 contend K AH0 N T EH1 N D
 contended K AH0 N T EH1 N D IH0 D
 contender K AH0 N T EH1 N D ER0
@@ -25405,7 +25415,8 @@ copilot K OW1 P AY0 L AH0 T
 copilots K OW1 P AY0 L AH0 T S
 coping K OW1 P IH0 NG
 copious K OW1 P IY0 AH0 S
-copiously K OW1 P Y AH0 S L IY0
+copiously K OW1 P IY0 AH0 S L IY0
+copiously(2) K OW1 P Y AH0 S L IY0
 coplan K AA1 P L AH0 N
 copland K OW1 P L AH0 N D
 copland(2) K AA1 P L AH0 N D
@@ -31342,8 +31353,9 @@ desperado D EH2 S P ER0 AA1 D OW0
 desperadoes D EH2 S P ER0 AA1 D OW0 Z
 desperate D EH1 S P R IH0 T
 desperate(2) D EH1 S P ER0 IH0 T
-desperately D EH1 S P ER0 AH0 T L IY0
-desperately(2) D EH1 S P R AH0 T L IY0
+desperately D EH1 S P R IH0 T L IY0
+desperately(2) D EH1 S P ER0 AH0 T L IY0
+desperately(3) D EH1 S P R AH0 T L IY0
 desperation D EH2 S P ER0 EY1 SH AH0 N
 desperation(2) D EH2 S P ER0 EY1 SH IH0 N
 despicable D IH0 S P IH1 K AH0 B AH0 L
@@ -32829,8 +32841,10 @@ disbar D IH2 S B AA1 R
 disbarment D IH2 S B AA1 R M AH0 N T
 disbarred D IH0 S B AA1 R D
 disbelief D IH2 S B IH0 L IY1 F
-disbelieve D IH0 S B AH0 L IY1 V
-disbelieving D IH0 S B AH0 L IY1 V IH0 NG
+disbelieve D IH0 S B IH0 L IY1 V
+disbelieve(2) D IH0 S B AH0 L IY1 V
+disbelieving D IH0 S B IH0 L IY1 V IH0 NG
+disbelieving(2) D IH0 S B AH0 L IY1 V IH0 NG
 disbro D IH1 S B R OW0
 disbrow D IH1 S B R AW0
 disburse D IH0 S B ER1 S
@@ -32913,7 +32927,8 @@ discontinuation D IH2 S K AH0 N T IH2 N Y UW0 EY1 SH AH0 N
 discontinue D IH0 S K AH0 N T IH1 N Y UW0
 discontinued D IH0 S K AH0 N T IH1 N Y UW0 D
 discontinuing D IH0 S K AH0 N T IH1 N Y UW0 IH0 NG
-discontinuity D IH0 S K AA2 N T IH0 N UW1 AH0 T IY0
+discontinuity D IH0 S K AA2 N T AH0 N UW1 AH0 T IY0
+discontinuity(2) D IH0 S K AA2 N T IH0 N UW1 AH0 T IY0
 discord D IH1 S K AO0 R D
 discordant D IH0 S K AO1 R D AH0 N T
 discos D IH1 S K OW0 Z
@@ -32931,7 +32946,8 @@ discounting D IH1 S K AW2 N T IH0 NG
 discounting(2) D IH1 S K AW2 N IH0 NG
 discounts D IH0 S K AW1 N T S
 discounts(2) D IH1 S K AW2 N T S
-discourage D IH0 S K ER1 IH0 JH
+discourage D IH0 S K ER1 AH0 JH
+discourage(2) D IH0 S K ER1 IH0 JH
 discouraged D IH0 S K ER1 AH0 JH D
 discouraged(2) D IH0 S K ER1 IH0 JH D
 discouragement D IH0 S K ER1 IH0 JH M AH0 N T
@@ -32998,19 +33014,29 @@ diseases D IH0 Z IY1 Z IH0 Z
 diseases(2) D IH0 Z IY1 Z AH0 Z
 disembark D IH0 S EH0 M B AA1 R K
 disembarkation D IH0 S EH2 M B AA0 R K EY1 SH AH0 N
-disembodied D IH0 S IH0 B AA1 D IY0 D
-disembody D IH0 S IH0 B AA1 D IY0
-disenchanted D IH0 S IH0 N CH AE1 N T IH0 D
-disenchanted(2) D IH0 S IH0 N CH AE1 N IH0 D
-disenchantment D IH0 S IH0 N CH AE1 N T M AH0 N T
-disenfranchise D IH0 S IH0 N F R AE1 N CH AY2 Z
-disenfranchised D IH0 S IH0 N F R AE1 N CH AY2 Z D
-disenfranchisement D IH0 S IH0 N F R AE1 N CH AY2 Z M AH0 N T
-disengage D IH0 S IH0 N G EY1 JH
-disengaged D IH0 S IH0 N G EY1 JH D
-disengagement D IH0 S IH0 N G EY1 JH M AH0 N T
-disengaging D IH0 S IH0 N G EY1 JH IH0 NG
-disentangle D IH2 S AH0 N T AE1 NG G AH0 L
+disembodied D IH2 S IH0 M B AA1 D IY0 D
+disembody D IH2 S IH0 M B AA1 D IY0
+disenchanted D IH0 S EH0 N CH AE1 N T IH0 D
+disenchanted(2) D IH0 S IH0 N CH AE1 N T IH0 D
+disenchanted(3) D IH0 S IH0 N CH AE1 N IH0 D
+disenchantment D IH0 S EH0 N CH AE1 N T M AH0 N T
+disenchantment(2) D IH0 S IH0 N CH AE1 N T M AH0 N T
+disenfranchise D IH0 S EH0 N F R AE1 N CH AY2 Z
+disenfranchise(2) D IH0 S IH0 N F R AE1 N CH AY2 Z
+disenfranchised D IH0 S EH0 N F R AE1 N CH AY2 Z D
+disenfranchised(2) D IH0 S IH0 N F R AE1 N CH AY2 Z D
+disenfranchisement D IH0 S EH0 N F R AE1 N CH AY2 Z M AH0 N T
+disenfranchisement(2) D IH0 S IH0 N F R AE1 N CH AY2 Z M AH0 N T
+disengage D IH0 S EH0 NG G EY1 JH
+disengage(2) D IH0 S IH0 N G EY1 JH
+disengaged D IH0 S EH0 NG G EY1 JH D
+disengaged(2) D IH0 S IH0 N G EY1 JH D
+disengagement D IH0 S EH0 NG G EY1 JH M AH0 N T
+disengagement(2) D IH0 S IH0 N G EY1 JH M AH0 N T
+disengaging D IH0 S EH0 NG G EY1 JH IH0 NG
+disengaging(2) D IH0 S IH0 N G EY1 JH IH0 NG
+disentangle D IH2 S EH0 N T AE1 NG G AH0 L
+disentangle(2) D IH2 S AH0 N T AE1 NG G AH0 L
 disequilibrium D IH0 S IY2 K W AH0 L IH1 B R IY0 AH0 M
 disestablishment D IH0 S IH0 S T AE1 B L IH0 SH M AH0 N T
 disfavor D IH0 S F EY1 V ER0
@@ -33094,7 +33120,8 @@ disintegrates D IH0 S IH1 N T AH0 G R EY2 T S
 disintegrating D IH0 S IH1 N T AH0 G R EY2 T IH0 NG
 disintegration D IH0 S IH2 N T AH0 G R EY1 SH AH0 N
 disintegration(2) D IH0 S IH2 N AH0 G R EY1 SH AH0 N
-disinterest D IH0 S IH1 N T ER0 AH0 S T
+disinterest D IH0 S IH1 N T R IH0 S T
+disinterest(2) D IH0 S IH1 N T ER0 AH0 S T
 disinterested D IH0 S IH1 N T R IH0 S T IH0 D
 disinterested(2) D IH0 S IH1 N R IH0 S T IH0 D
 disinvestment D IH0 S IH0 N V EH1 S T M AH0 N T
@@ -33253,11 +33280,13 @@ dispositions D IH2 S P AH0 Z IH1 SH AH0 N Z
 dispositive D IH2 S P AA1 Z AH0 T IH0 V
 dispossess D IH2 S P AH0 Z EH1 S
 dispossessed D IH2 S P AH0 Z EH1 S T
-disproportionate D IH2 S P R AH0 P AO1 R SH AH0 N IH0 T
+disproportionate D IH2 S P R AH0 P AO1 R SH AH0 N AH0 T
+disproportionate(2) D IH2 S P R AH0 P AO1 R SH AH0 N IH0 T
 disproportionately D IH2 S P R AH0 P AO1 R SH AH0 N AH0 T L IY0
 disprove D IH0 S P R UW1 V
 disproved D IH0 S P R UW1 V D
-disproven D IH0 S P R UW1 V IH0 N
+disproven D IH0 S P R UW1 V AH0 N
+disproven(2) D IH0 S P R UW1 V IH0 N
 disproves D IH0 S P R UW1 V Z
 disputable D IH0 S P Y UW1 T AH0 B AH0 L
 disputation D IH2 S P Y UW0 T EY1 SH AH0 N
@@ -33295,7 +33324,8 @@ disruptions D IH0 S R AH1 P SH AH0 N Z
 disruptive D IH0 S R AH1 P T IH0 V
 disrupts D IH0 S R AH1 P T S
 diss D IH1 S
-dissatisfaction D IH2 S AE0 T IH0 S F AE1 K SH AH0 N
+dissatisfaction D IH2 S S AE2 T AH0 S F AE1 K SH AH0 N
+dissatisfaction(2) D IH2 S AE0 T IH0 S F AE1 K SH AH0 N
 dissatisfied D IH0 S AE1 T AH0 S F AY2 D
 dissatisfy D IH0 S AE1 T AH0 S F AY2
 dissect D AY0 S EH1 K T
@@ -33353,7 +33383,8 @@ dissonance D IH1 S AH0 N AH0 N S
 dissonant D IH1 S AH0 N AH0 N T
 dissuade D IH0 S W EY1 D
 dissuaded D IH0 S W EY1 D IH0 D
-dissymmetric D IH2 S IH0 M EH1 T R IH0 K
+dissymmetric D IH2 S S AH0 M EH1 T R IH0 K
+dissymmetric(2) D IH2 S IH0 M EH1 T R IH0 K
 dissymmetry D IH0 S IH1 M AH0 T R IY0
 distad D IH1 S T AH0 D
 distal D IH1 S T AH0 L
@@ -33432,8 +33463,10 @@ distributor D IH0 S T R IH1 B Y AH0 T ER0
 distributor's D IH0 S T R IH1 B Y UW0 T ER0 Z
 distributors D IH0 S T R IH1 B Y AH0 T ER0 Z
 distributors' D IH0 S T R IH1 B Y AH0 T ER0 Z
-distributorship D IH0 S T R IH1 B Y UW0 T ER0 SH IH2 P
-distributorships D IH0 S T R IH1 B Y UW0 T ER0 SH IH2 P S
+distributorship D IH0 S T R IH1 B Y AH0 T ER0 SH IH2 P
+distributorship(2) D IH0 S T R IH1 B Y UW0 T ER0 SH IH2 P
+distributorships D IH0 S T R IH1 B Y AH0 T ER0 SH IH2 P S
+distributorships(2) D IH0 S T R IH1 B Y UW0 T ER0 SH IH2 P S
 district D IH1 S T R IH0 K T
 district's D IH1 S T R IH0 K T S
 districting D IH1 S T R IH0 K T IH0 NG
@@ -37227,7 +37260,8 @@ eleen EH1 L IY2 N
 elefante EH0 L EH0 F AA1 N T IY0
 elegance EH1 L AH0 G AH0 N S
 elegant EH1 L AH0 G AH0 N T
-elegantly EH1 L IH0 G AH0 N T L IY2
+elegantly EH1 L AH0 G AH0 N T L IY2
+elegantly(2) EH1 L IH0 G AH0 N T L IY2
 elegy EH1 L AH0 JH IY2
 elek EH1 L IH0 K
 elektra EH0 L EH1 K T R AH0
@@ -37652,14 +37686,16 @@ embellish IH0 M B EH1 L IH0 SH
 embellished EH0 M B EH1 L IH0 SH T
 embellishes EH0 M B EH1 L IH0 SH IH0 Z
 embellishing EH0 M B EH1 L IH0 SH IH0 NG
-embellishment EH0 M B EH1 L IH0 SH M AH0 N T
+embellishment IH0 M B EH1 L IH0 SH M AH0 N T
+embellishment(2) EH0 M B EH1 L IH0 SH M AH0 N T
 ember EH1 M B ER0
 embers EH1 M B ER0 Z
 emberson EH1 M B ER0 S AH0 N
 emberton EH1 M B ER0 T AH0 N
 embezzle IH0 M B EH1 Z AH0 L
 embezzled IH0 M B EH1 Z AH0 L D
-embezzlement EH0 M B EH1 Z AH0 L M AH0 N T
+embezzlement IH0 M B EH1 Z AH0 L M AH0 N T
+embezzlement(2) EH0 M B EH1 Z AH0 L M AH0 N T
 embezzler IH0 M B EH1 Z AH0 L ER0
 embezzler(2) EH0 M B EH1 Z L ER0
 embezzlers IH0 M B EH1 Z AH0 L ER0 Z
@@ -38007,11 +38043,13 @@ enabling(3) IH0 N EY1 B L IH0 NG
 enact IH0 N AE1 K T
 enacted EH0 N AE1 K T IH0 D
 enacting EH0 N AE1 K T IH0 NG
-enactment EH0 N AE1 K T M AH0 N T
-enactment(2) EH0 N AE1 K M AH0 N T
-enactments EH2 N AE1 K T M AH0 N T S
-enactments(2) EH2 N AE1 K M AH0 N T S
-enactments(3) EH2 N AE1 K M AH0 N S
+enactment IH0 N AE1 K T M AH0 N T
+enactment(2) EH0 N AE1 K T M AH0 N T
+enactment(3) EH0 N AE1 K M AH0 N T
+enactments IH0 N AE1 K T M AH0 N T S
+enactments(2) EH2 N AE1 K T M AH0 N T S
+enactments(3) EH2 N AE1 K M AH0 N T S
+enactments(4) EH2 N AE1 K M AH0 N S
 enacts IH2 N AE1 K T S
 enamel IH0 N AE1 M AH0 L
 enameled IH0 N AE1 M AH0 L D
@@ -38111,7 +38149,8 @@ encroach IH0 N K R OW1 CH
 encroached IH0 N K R OW1 CH T
 encroaches IH0 N K R OW1 CH IH0 Z
 encroaching IH0 N K R OW1 CH IH0 NG
-encroachment EH0 N K R OW1 CH M AH0 N T
+encroachment IH0 N K R OW1 CH M AH0 N T
+encroachment(2) EH0 N K R OW1 CH M AH0 N T
 encroachments IH0 N K R OW1 CH M AH0 N T S
 encrust EH0 N K R AH1 S T
 encrusted EH0 N K R AH1 S T IH0 D
@@ -38148,7 +38187,8 @@ ende EH1 N D
 endear EH0 N D IY1 R
 endeared EH0 N D IY1 R D
 endearing EH0 N D IY1 R IH0 NG
-endearment IH0 N D IH1 R M AH0 N T
+endearment EH0 N D IY1 R M AH0 N T
+endearment(2) IH0 N D IH1 R M AH0 N T
 endeavor IH0 N D EH1 V ER0
 endeavor's IH0 N D EH1 V ER0 Z
 endeavored IH0 N D EH1 V ER0 D
@@ -38279,7 +38319,8 @@ enforcer EH0 N F AO1 R S ER0
 enforcers EH0 N F AO1 R S ER0 Z
 enforces EH0 N F AO1 R S IH0 Z
 enforcing EH0 N F AO1 R S IH0 NG
-enfranchise IH0 N F R AE1 N CH AY2 Z
+enfranchise EH0 N F R AE1 N CH AY2 Z
+enfranchise(2) IH0 N F R AE1 N CH AY2 Z
 enfranchised EH0 N F R AE1 N CH AY2 Z D
 enfranchises EH0 N F R AE1 N CH AY2 Z IH0 Z
 eng EH1 NG
@@ -38418,8 +38459,10 @@ enlarge EH2 N L AA1 R JH
 enlarge(2) IH0 N L AA1 R JH
 enlarged EH2 N L AA1 R JH D
 enlarged(2) IH0 N L AA1 R JH D
-enlargement IH0 N L AA1 R JH M AH0 N T
-enlargements IH0 N L AA1 R JH M AH0 N T S
+enlargement EH2 N L AA1 R JH M AH0 N T
+enlargement(2) IH0 N L AA1 R JH M AH0 N T
+enlargements EH2 N L AA1 R JH M AH0 N T S
+enlargements(2) IH0 N L AA1 R JH M AH0 N T S
 enlarger IH0 N L AA1 R JH ER0
 enlarges IH0 N L AA1 R JH IH0 Z
 enlarging IH0 N L AA1 R JH IH0 NG
@@ -38679,7 +38722,8 @@ entoffen EH1 N T AH0 F AH0 N
 entoffen's EH1 N T AH0 F AH0 N Z
 entomb EH0 N T UW1 M
 entombed EH0 N T UW1 M D
-entombment IH0 N T UW1 M M AH0 N T
+entombment EH0 N T UW1 M M AH0 N T
+entombment(2) IH0 N T UW1 M M AH0 N T
 entomologist EH2 N T AH0 M AA1 L AH0 JH IH0 S T
 entomologists EH2 N T AH0 M AA1 L AH0 JH AH0 S T S
 entomology EH2 N T AH0 M AA1 L AH0 JH IY0
@@ -39511,8 +39555,10 @@ estonia EH0 S T OW1 N IY0 AH0
 estonian EH0 S T OW1 N IY0 AH0 N
 estonians EH0 S T OW1 N IY0 AH0 N Z
 estrada EH0 S T R AA1 D AH0
-estrange EH0 S T R EY1 N JH
-estranged EH0 S T R EY1 N JH D
+estrange IH0 S T R EY1 N JH
+estrange(2) EH0 S T R EY1 N JH
+estranged IH0 S T R EY1 N JH D
+estranged(2) EH0 S T R EY1 N JH D
 estrangement IH0 S T R EY1 N JH M AH0 N T
 estrella EH2 S T R EH1 L AH0
 estrich EH1 S T R IH0 K
@@ -39570,7 +39616,8 @@ ethers IY1 TH ER0 Z
 etherton EH1 TH ER0 T AH0 N
 ethic EH1 TH IH0 K
 ethical EH1 TH IH0 K AH0 L
-ethically EH1 TH IH0 K AH0 L IY0
+ethically EH1 TH IH0 K L IY0
+ethically(2) EH1 TH IH0 K AH0 L IY0
 ethicist EH1 TH IH0 S IH0 S T
 ethicists EH1 TH IH0 S IH0 S T S
 ethicon EH1 TH IH0 K AA2 N
@@ -39885,14 +39932,17 @@ eventful IH0 V EH1 N T F AH0 L
 eventful(2) IY0 V EH1 N T F AH0 L
 events IH0 V EH1 N T S
 events(2) IY0 V EH1 N T S
-eventual AH0 V EH1 N CH UW0 AH0 L
-eventual(2) IY0 V EH1 N CH UW0 AH0 L
-eventuality AH0 V EH2 N CH UW0 AE1 L AH0 T IY0
-eventuality(2) IY0 V EH2 N CH UW0 AE1 L AH0 T IY0
-eventually IH0 V EH1 N CH AH0 W AH0 L IY0
-eventually(2) IH0 V EH1 N SH AH0 L IY0
-eventually(3) IY0 V EH1 N CH AH0 W AH0 L IY0
-eventually(4) IY0 V EH1 N SH AH0 L IY0
+eventual IH0 V EH1 N CH UW0 AH0 L
+eventual(2) AH0 V EH1 N CH UW0 AH0 L
+eventual(3) IY0 V EH1 N CH UW0 AH0 L
+eventuality IH0 V EH2 N CH UW0 AE1 L AH0 T IY0
+eventuality(2) AH0 V EH2 N CH UW0 AE1 L AH0 T IY0
+eventuality(3) IY0 V EH2 N CH UW0 AE1 L AH0 T IY0
+eventually IH0 V EH1 N CH UW0 AH0 L IY0
+eventually(2) IH0 V EH1 N CH AH0 W AH0 L IY0
+eventually(3) IH0 V EH1 N SH AH0 L IY0
+eventually(4) IY0 V EH1 N CH AH0 W AH0 L IY0
+eventually(5) IY0 V EH1 N SH AH0 L IY0
 ever EH1 V ER0
 everage EH1 V ER0 IH0 JH
 everard EH1 V ER0 ER0 D
@@ -40333,7 +40383,8 @@ exist IH0 G Z IH1 S T
 existed IH0 G Z IH1 S T IH0 D
 existence EH0 G Z IH1 S T AH0 N S
 existence(2) IH0 G Z IH1 S T AH0 N S
-existent EH0 G Z IH1 S T AH0 N T
+existent IH0 G Z IH1 S T AH0 N T
+existent(2) EH0 G Z IH1 S T AH0 N T
 existential EH2 G Z IH2 S T EH1 N SH AH0 L
 existing IH0 G Z IH1 S T IH0 NG
 exists IH0 G Z IH1 S T S
@@ -40432,7 +40483,8 @@ expenses IH0 K S P EH1 N S IH0 Z
 expenses(2) IH0 K S P EH1 N S AH0 Z
 expensing IH0 K S P EH1 N S IH0 NG
 expensive IH0 K S P EH1 N S IH0 V
-expensively EH2 K S P EH1 N S IH0 V L IY0
+expensively IH0 K S P EH1 N S IH0 V L IY0
+expensively(2) EH2 K S P EH1 N S IH0 V L IY0
 experience IH0 K S P IH1 R IY0 AH0 N S
 experienced IH0 K S P IH1 R IY0 AH0 N S T
 experiences IH0 K S P IH1 R IY0 AH0 N S IH0 Z
@@ -40513,7 +40565,8 @@ exploring IH0 K S P L AO1 R IH0 NG
 explosion IH0 K S P L OW1 ZH AH0 N
 explosions IH0 K S P L OW1 ZH AH0 N Z
 explosive IH0 K S P L OW1 S IH0 V
-explosively EH2 K S P L OW1 S IH0 V L IY0
+explosively IH0 K S P L OW1 S IH0 V L IY0
+explosively(2) EH2 K S P L OW1 S IH0 V L IY0
 explosives IH0 K S P L OW1 S IH0 V Z
 explosivos EH2 K S P L AH0 S IY1 V OW0 S
 expo EH1 K S P OW0
@@ -40559,7 +40612,8 @@ expressionless IH0 K S P R EH1 SH AH0 N L AH0 S
 expressions IH0 K S P R EH1 SH AH0 N Z
 expressive IH0 K S P R EH1 S IH0 V
 expressivity EH2 K S P R AH0 S IH1 V AH0 T IY0
-expressly EH0 K S P R EH1 S L IY0
+expressly IH0 K S P R EH1 S L IY0
+expressly(2) EH0 K S P R EH1 S L IY0
 expresso IH0 K S P R EH1 S OW0
 expresso(2) EH0 K S P R EH1 S OW0
 expressway IH0 K S P R EH1 S W EY2
@@ -40571,7 +40625,7 @@ expulsion IH0 K S P AH1 L SH AH0 N
 expulsions IH0 K S P AH1 L SH AH0 N Z
 expunge IH0 K S P AH1 N JH
 expunged IH0 K S P AH1 N JH D
-exquisite EH1 K S K W AH0 Z AH0 T
+exquisite EH1 K S K W IH0 Z IH0 T
 exquisitely EH2 K S K W IH1 Z IH0 T L IY0
 extant EH1 K S T AH0 N T
 extel EH1 K S T EH2 L
@@ -40825,7 +40879,8 @@ fabrizius F AE2 B R IY1 Z IY0 AH0 S
 fabron F AE1 B R AH0 N
 fabry F AE1 B R IY0
 fabulous F AE1 B Y AH0 L AH0 S
-fabulously F AE1 B Y UW0 L AH0 S L IY0
+fabulously F AE1 B Y AH0 L AH0 S L IY0
+fabulously(2) F AE1 B Y UW0 L AH0 S L IY0
 fac F AE1 K
 facade F AH0 S AA1 D
 facades F AH0 S AA1 D Z
@@ -44338,12 +44393,12 @@ forgery F AO1 R JH ER0 IY0
 forges F AO1 R JH IH0 Z
 forget F ER0 G EH1 T
 forget(2) F AO0 R G EH1 T
-forgetful F AO0 R G EH1 T F AH0 L
-forgetful(2) F ER0 G EH1 T F AH0 L
+forgetful F ER0 G EH1 T F AH0 L
+forgetful(2) F AO0 R G EH1 T F AH0 L
 forgets F ER0 G EH1 T S
 forgets(2) F AO0 R G EH1 T S
-forgettable F AO0 R G EH1 T AH0 B AH0 L
-forgettable(2) F ER0 G EH1 T AH0 B AH0 L
+forgettable F ER0 G EH1 T AH0 B AH0 L
+forgettable(2) F AO0 R G EH1 T AH0 B AH0 L
 forgette F ER0 ZH EH1 T
 forgetting F ER0 G EH1 T IH0 NG
 forgetting(2) F AO0 R G EH1 T IH0 NG
@@ -44352,8 +44407,8 @@ forgie F AO1 R JH IY0
 forging F AO1 R JH IH0 NG
 forgings F AO1 R JH IH0 NG Z
 forgione F AO0 R JH OW1 N IY0
-forgivable F AO0 R G IH1 V AH0 B AH0 L
-forgivable(2) F ER0 G IH1 V AH0 B AH0 L
+forgivable F ER0 G IH1 V AH0 B AH0 L
+forgivable(2) F AO0 R G IH1 V AH0 B AH0 L
 forgive F ER0 G IH1 V
 forgive(2) F AO0 R G IH1 V
 forgiven F ER0 G IH1 V AH0 N
@@ -55153,7 +55208,8 @@ heterogeneity HH EH2 T ER0 AH0 JH IH0 N IY1 AH0 T IY0
 heterogeneity(2) HH EH2 T ER0 AH0 JH IH0 N EY1 AH0 T IY0
 heterogeneous HH EH2 T ER0 AH0 JH IY1 N Y AH0 S
 heterosexual HH EH2 T ER0 OW0 S EH1 K SH AH0 W AH0 L
-heterosexuality HH EH2 T ER0 OW0 S EH0 K SH AH0 W AE1 L AH0 T IY0
+heterosexuality HH EH2 T ER0 OW0 S EH2 K SH UW0 AE1 L AH0 T IY0
+heterosexuality(2) HH EH2 T ER0 OW0 S EH0 K SH AH0 W AE1 L AH0 T IY0
 heterosexuals HH EH2 T ER0 OW0 S EH1 K SH AH0 W AH0 L Z
 heterosis HH EH2 T ER0 OW1 S AH0 S
 heterosporous HH EH2 T ER0 AA1 S P ER0 AH0 S
@@ -58810,7 +58866,8 @@ imlay IH1 M L EY0
 imler IH1 M L ER0
 imm IH1 M
 immaculate IH2 M AE1 K Y UW0 L IH0 T
-immaculately IH2 M AE1 K Y AH0 L AH0 T L IY0
+immaculately IH2 M AE1 K Y UW0 L IH0 T L IY0
+immaculately(2) IH2 M AE1 K Y AH0 L AH0 T L IY0
 immanence IH1 M AH0 N AH0 N S
 immanent IH1 M AH0 N AH0 N T
 immanuel IH2 M AE1 N Y UW0 AH0 L
@@ -59599,19 +59656,26 @@ indited IH2 N D AY1 T IH0 D
 indium IH1 N D IY0 AH0 M
 individual IH2 N D AH0 V IH1 JH AH0 W AH0 L
 individual's IH2 N D AH0 V IH1 JH AH0 W AH0 L Z
-individualism IH2 N D IH0 V IH1 JH UW0 AH0 L IH2 Z AH0 M
-individualist IH2 N D IH0 V IH1 JH UW0 AH0 L IH0 S T
-individualistic IH2 N D IH0 V IH2 JH UW0 AH0 L IH1 S T IH0 K
+individualism IH2 N D AH0 V IH1 JH UW0 AH0 L IH2 Z AH0 M
+individualism(2) IH2 N D IH0 V IH1 JH UW0 AH0 L IH2 Z AH0 M
+individualist IH2 N D AH0 V IH1 JH UW0 AH0 L IH0 S T
+individualist(2) IH2 N D IH0 V IH1 JH UW0 AH0 L IH0 S T
+individualistic IH2 N D AH0 V IH2 JH UW0 AH0 L IH1 S T IH0 K
+individualistic(2) IH2 N D IH0 V IH2 JH UW0 AH0 L IH1 S T IH0 K
 individualists IH2 N D AH0 V IH1 JH UW0 AH0 L IH0 S T S
-individuality IH2 N D IH2 V IH0 JH UW0 AE1 L AH0 T IY0
-individualize IH2 N D IH0 V IH1 JH UW0 AH0 L AY0 Z
-individualize(2) IH2 N D IH0 V IH1 JH AH0 L AY0 Z
-individualized IH2 N D IH0 V IH1 JH UW0 AH0 L AY0 Z D
-individualized(2) IH2 N D IH0 V IH1 JH AH0 L AY0 Z D
+individuality IH2 N D AH0 V IH0 JH UW0 AE1 L AH0 T IY0
+individuality(2) IH2 N D IH2 V IH0 JH UW0 AE1 L AH0 T IY0
+individualize IH2 N D AH0 V IH1 JH UW0 AH0 L AY0 Z
+individualize(2) IH2 N D IH0 V IH1 JH UW0 AH0 L AY0 Z
+individualize(3) IH2 N D IH0 V IH1 JH AH0 L AY0 Z
+individualized IH2 N D AH0 V IH1 JH UW0 AH0 L AY0 Z D
+individualized(2) IH2 N D IH0 V IH1 JH UW0 AH0 L AY0 Z D
+individualized(3) IH2 N D IH0 V IH1 JH AH0 L AY0 Z D
 individually IH2 N D IH0 V IH1 JH UW0 AH0 L IY0
 individually(2) IH2 N D IH0 V IH1 JH AH0 L IY0
 individuals IH2 N D AH0 V IH1 JH AH0 W AH0 L Z
-individuals' IH2 N D IH0 V IH1 JH AH0 W AH0 L Z
+individuals' IH2 N D AH0 V IH1 JH UW0 AH0 L Z
+individuals'(2) IH2 N D IH0 V IH1 JH AH0 W AH0 L Z
 indivisible IH2 N D IH0 V IH1 Z IH0 B AH0 L
 indo IH1 N D OW0
 indo-european IH2 N D OW0 Y UH2 R AH0 P IY1 AH0 N
@@ -60589,7 +60653,8 @@ interactivity(2) IH2 N ER0 AE2 K T IH1 V AH0 T IY0
 interacts IH2 N T ER0 AE1 K T S
 interacts(2) IH2 N ER0 AE1 K T S
 interagency IH2 N T ER0 EY1 JH AH0 N S IY0
-interamerican IH2 N T ER0 AH0 M EH1 R AH0 K AH0 N
+interamerican IH2 N T ER0 AH0 M EH1 R IH0 K AH0 N
+interamerican(2) IH2 N T ER0 AH0 M EH1 R AH0 K AH0 N
 interand IH1 N T ER0 AH0 N D
 interbank IH2 N T ER0 B AE1 NG K
 interbred IH2 N T ER0 B R EH1 D
@@ -60652,14 +60717,16 @@ intercourse(2) IH1 N ER0 K AO2 R S
 intercultural IH2 N T ER0 K AH1 L CH ER0 AH0 L
 intercurrent IH2 N T ER0 K ER1 AH0 N T
 interdealer IH1 N T ER0 D IY2 L ER0
-interdependence IH2 N T ER0 D AH0 P EH1 N D AH0 N S
+interdependence IH2 N T ER0 D IH0 P EH1 N D AH0 N S
+interdependence(2) IH2 N T ER0 D AH0 P EH1 N D AH0 N S
 interdependent IH2 N T ER0 D IH0 P EH1 N D AH0 N T
 interdict IH1 N T ER0 D IH2 K T
 interdicted IH1 N T ER0 D IH2 K T IH0 D
 interdictes IH1 N T ER0 D IH2 K T S
 interdicting IH2 N T ER0 D IH1 K T IH0 NG
 interdiction IH2 N T ER0 D IH1 K SH AH0 N
-interdigital IH2 N T ER0 D IH1 JH AH0 T AH0 L
+interdigital IH2 N T ER0 D IH1 JH IH0 T AH0 L
+interdigital(2) IH2 N T ER0 D IH1 JH AH0 T AH0 L
 interdisciplinary IH2 N T ER0 D IH1 S AH0 P L AH0 N EH2 R IY0
 interdyne IH1 N T ER0 D AY2 N
 interest IH1 N T R IH0 S T
@@ -60777,7 +60844,8 @@ intermixed IH2 N T ER0 M IH1 K S T
 intermixing IH1 N T ER0 M IH1 K S IH0 NG
 intermodal IH2 N T ER0 M OW1 D AH0 L
 intermolecular IH2 N T ER0 M AH0 L EH1 K Y AH0 L ER0
-intermountain IH2 N T ER0 M AW1 N T IH0 N
+intermountain IH2 N T ER0 M AW1 N T AH0 N
+intermountain(2) IH2 N T ER0 M AW1 N T IH0 N
 intern IH1 N T ER0 N
 internacional IH2 N T ER0 N AE1 SH AH0 N AH0 L
 internacional(2) IH2 N T ER0 N AA2 S IY0 OW0 N AE1 L
@@ -60828,8 +60896,10 @@ interns IH1 N T ER0 N Z
 internship IH1 N T ER0 N SH IH2 P
 internships IH1 N T ER0 N SH IH2 P S
 interoffice IH2 N T ER0 AO1 F IH0 S
-interoperate IH2 N T ER0 AO1 P ER0 EY2 T
-interoperates IH2 N T ER0 AO1 P ER0 EY2 T S
+interoperate IH2 N T ER0 AA1 P ER0 EY2 T
+interoperate(2) IH2 N T ER0 AO1 P ER0 EY2 T
+interoperates IH2 N T ER0 AA1 P ER0 EY2 T S
+interoperates(2) IH2 N T ER0 AO1 P ER0 EY2 T S
 interpart IH1 N T ER0 P AA2 R T
 interpersonal IH2 N T ER0 P ER1 S AH0 N AH0 L
 interplanetary IH2 N T ER0 P L AE1 N AH0 T EH2 R IY0
@@ -60849,7 +60919,8 @@ interpreters IH2 N T ER1 P R AH0 T ER0 Z
 interpreting IH2 N T ER1 P R AH0 T IH0 NG
 interpretive IH2 N T ER1 P R AH0 T IH0 V
 interprets IH2 N T ER1 P R AH0 T S
-interprovincial IH2 N T ER0 P R OW0 V IH1 N SH AH0 L
+interprovincial IH2 N T ER0 P R AH0 V IH1 N SH AH0 L
+interprovincial(2) IH2 N T ER0 P R OW0 V IH1 N SH AH0 L
 interpublic IH2 N T ER0 P AH1 B L IH0 K
 interpublic's IH2 N T ER0 P AH1 B L IH0 K S
 interracial IH2 N T ER0 R EY1 SH AH0 L
@@ -60859,7 +60930,8 @@ interregnum IH2 N T ER0 R EH1 G N AH0 M
 interrelate IH2 N T ER0 R IH0 L EY1 T
 interrelated IH2 N T ER0 R IH0 L EY1 T IH0 D
 interrelated(2) IH2 N T ER0 R IY0 L EY1 T IH0 D
-interrelationship IH1 N T ER0 R IY0 L EY1 SH AH0 N SH IH0 P
+interrelationship IH1 N T ER0 R IH0 L EY1 SH AH0 N SH IH0 P
+interrelationship(2) IH1 N T ER0 R IY0 L EY1 SH AH0 N SH IH0 P
 interrent IH1 N T ER0 EH2 N T
 interrent(2) IH1 N ER0 EH2 N T
 interrogate IH2 N T EH1 R AH0 G EY2 T
@@ -60899,7 +60971,8 @@ interstellar IH2 N T ER0 S T EH1 L ER0
 interstitial IH2 N T ER0 S T IH1 SH AH0 L
 intertan IH2 N T ER0 T AE1 N
 intertech IH1 N T ER0 T EH2 K
-intertechnology IH2 N T ER0 T AH0 K N AA1 L AH0 JH IY0
+intertechnology IH2 N T ER0 T EH0 K N AA1 L AH0 JH IY0
+intertechnology(2) IH2 N T ER0 T AH0 K N AA1 L AH0 JH IY0
 intertect IH1 N T ER0 T EH2 K T
 intertidal IH2 N T ER0 T AY1 D AH0 L
 intertrans IH1 N T ER0 T R AE2 N Z
@@ -70423,8 +70496,8 @@ lever(2) L IY1 V ER0
 leverage L EH1 V ER0 IH0 JH
 leverage(2) L EH1 V R IH0 JH
 leverage(3) L IY1 V ER0 IH0 JH
-leveraged L IY1 V ER0 IH0 JH D
-leveraged(2) L EH1 V ER0 IH0 JH D
+leveraged L EH1 V ER0 IH0 JH D
+leveraged(2) L IY1 V ER0 IH0 JH D
 leveraged(3) L EH1 V R IH0 JH D
 leveraging L EH1 V R IH0 JH IH0 NG
 leveraging(2) L EH1 V ER0 IH0 JH IH0 NG
@@ -77689,7 +77762,7 @@ medlen M EH1 D L AH0 N
 medler M EH1 D L ER0
 medley M EH1 D L IY0
 medlin M EH1 D L IH0 N
-medlock M EH1 D L AH0 K
+medlock M EH1 D L AA2 K
 mednick M EH1 D N IH0 K
 medoc M EH2 D AO1 K
 medoff M EH1 D AO0 F
@@ -79732,7 +79805,8 @@ ministering M IH1 N IH0 S T R IH0 NG
 ministers M IH1 N AH0 S T ER0 Z
 ministers(2) M IH1 N IH0 S T ER0 Z
 ministers' M IH1 N IH0 S T ER0 Z
-ministership M IH1 N IH0 S T ER0 SH IH0 P
+ministership M IH1 N AH0 S T ER0 SH IH0 P
+ministership(2) M IH1 N IH0 S T ER0 SH IH0 P
 ministral M IH1 N AH0 S T R AH0 L
 ministration M IH2 N AH0 S T R EY1 SH AH0 N
 ministrations M IH2 N AH0 S T R EY1 SH AH0 N Z
@@ -79950,7 +80024,8 @@ misapplied M IH2 S AH0 P L AY1 D
 misapplies M IH2 S AH0 P L AY1 Z
 misapply M IH0 S AH0 P L AY1
 misapplying M IH0 S AH0 P L AY1 IH0 NG
-misapprehension M IH0 S AE2 P R IY0 HH EH1 N SH AH0 N
+misapprehension M IH0 S AE2 P R IH0 HH EH1 N SH AH0 N
+misapprehension(2) M IH0 S AE2 P R IY0 HH EH1 N SH AH0 N
 misappropriate M IH0 S AH0 P R OW1 P R IY0 EY2 T
 misappropriated M IH2 S AH0 P R OW1 P R IY0 EY2 T IH0 D
 misappropriates M IH2 S AH0 P R OW1 P R IY0 EY2 T S
@@ -79959,16 +80034,21 @@ misappropriation M IH2 S AH0 P R OW2 P R IY0 EY1 SH AH0 N
 misater M IH0 S EY1 T ER0
 misawa M IH0 S AA1 W AH0
 misbegotten M IH2 S B AH0 G AA1 T AH0 N
-misbehave M IH2 S B AH0 HH EY1 V
-misbehave(2) M IH2 S B IY0 HH EY1 V
-misbehaved M IH2 S B AH0 HH EY1 V D
-misbehaved(2) M IH2 S B IY0 HH EY1 V D
-misbehaves M IH2 S B AH0 HH EY1 V Z
-misbehaves(2) M IH2 S B IY0 HH EY1 V Z
-misbehaving M IH2 S B AH0 HH EY1 V IH0 NG
-misbehaving(2) M IH2 S B IY0 HH EY1 V IH0 NG
-misbehavior M IH2 S B AH0 HH EY1 V Y ER0
-misbehavior(2) M IH2 S B IY0 HH EY1 V Y ER0
+misbehave M IH2 S B IH0 HH EY1 V
+misbehave(2) M IH2 S B AH0 HH EY1 V
+misbehave(3) M IH2 S B IY0 HH EY1 V
+misbehaved M IH2 S B IH0 HH EY1 V D
+misbehaved(2) M IH2 S B AH0 HH EY1 V D
+misbehaved(3) M IH2 S B IY0 HH EY1 V D
+misbehaves M IH2 S B IH0 HH EY1 V Z
+misbehaves(2) M IH2 S B AH0 HH EY1 V Z
+misbehaves(3) M IH2 S B IY0 HH EY1 V Z
+misbehaving M IH2 S B IH0 HH EY1 V IH0 NG
+misbehaving(2) M IH2 S B AH0 HH EY1 V IH0 NG
+misbehaving(3) M IH2 S B IY0 HH EY1 V IH0 NG
+misbehavior M IH2 S B IH0 HH EY1 V Y ER0
+misbehavior(2) M IH2 S B AH0 HH EY1 V Y ER0
+misbehavior(3) M IH2 S B IY0 HH EY1 V Y ER0
 misbrener M IH1 S B R EH2 N ER0
 miscalculate M IH0 S K AE1 L K Y AH0 L EY2 T
 miscalculated M IH0 S K AE1 L K Y AH0 L EY2 T IH0 D
@@ -79986,12 +80066,18 @@ miscellany M IH1 S AH0 L EY2 N IY0
 misch M IH1 SH
 mischa M IY1 SH AH0
 mischa(2) M IH1 SH AH0
-mischaracterization M IH0 S K AE2 R AH0 K T ER0 AH0 Z EY1 SH AH0 N
-mischaracterizations M IH0 S K AE2 R AH0 K T ER0 AH0 Z EY1 SH AH0 N Z
-mischaracterize M IH0 S K AE1 R AH0 K T ER0 AY2 Z
-mischaracterized M IH0 S K AE1 R AH0 K T ER0 AY2 Z D
-mischaracterizes M IH0 S K AE1 R AH0 K T ER0 AY2 Z IH0 Z
-mischaracterizing M IH0 S K AE1 R AH0 K T ER0 AY2 Z IH0 NG
+mischaracterization M IH0 S K EH2 R AH0 K T ER0 IH0 Z EY1 SH AH0 N
+mischaracterization(2) M IH0 S K AE2 R AH0 K T ER0 AH0 Z EY1 SH AH0 N
+mischaracterizations M IH0 S K EH2 R AH0 K T ER0 IH0 Z EY1 SH AH0 N Z
+mischaracterizations(2) M IH0 S K AE2 R AH0 K T ER0 AH0 Z EY1 SH AH0 N Z
+mischaracterize M IH0 S K EH1 R IH0 K T ER0 AY2 Z
+mischaracterize(2) M IH0 S K AE1 R AH0 K T ER0 AY2 Z
+mischaracterized M IH0 S K EH1 R IH0 K T ER0 AY2 Z D
+mischaracterized(2) M IH0 S K AE1 R AH0 K T ER0 AY2 Z D
+mischaracterizes M IH0 S K EH1 R IH0 K T ER0 AY2 Z IH0 Z
+mischaracterizes(2) M IH0 S K AE1 R AH0 K T ER0 AY2 Z IH0 Z
+mischaracterizing M IH0 S K EH1 R IH0 K T ER0 AY2 Z IH0 NG
+mischaracterizing(2) M IH0 S K AE1 R AH0 K T ER0 AY2 Z IH0 NG
 mischarge M IH0 S CH AA1 R JH
 mischarged M IH0 S CH AA1 R JH D
 mischarges M IH0 S CH AA1 R JH IH0 Z
@@ -80030,13 +80116,19 @@ misdeed M IH1 S D IY1 D
 misdeeds M IH0 S D IY1 D Z
 misdemeanor M IH2 S D AH0 M IY1 N ER0
 misdemeanors M IH2 S D AH0 M IY1 N ER0 Z
-misdiagnose M IH0 S D AY2 IH0 G N OW1 Z
-misdiagnosed M IH0 S D AY2 IH0 G N OW1 Z D
-misdiagnoses M IH0 S D AY2 IH0 G N OW1 S IY0 Z
-misdiagnoses(2) M IH0 S D AY2 IH0 G N OW1 S IH0 Z
-misdiagnosis M IH0 S D AY2 IH0 G N OW1 S AH0 S
-misdirect M IH0 S D IH0 R EH1 K T
-misdirected M IH0 S D IH0 R EH1 K T IH0 D
+misdiagnose M IH0 S D AY2 AH0 G N OW1 S
+misdiagnose(2) M IH0 S D AY2 IH0 G N OW1 Z
+misdiagnosed M IH0 S D AY2 AH0 G N OW1 S T
+misdiagnosed(2) M IH0 S D AY2 IH0 G N OW1 Z D
+misdiagnoses M IH0 S D AY2 AH0 G N OW1 S IY0 Z
+misdiagnoses(2) M IH0 S D AY2 IH0 G N OW1 S IY0 Z
+misdiagnoses(3) M IH0 S D AY2 IH0 G N OW1 S IH0 Z
+misdiagnosis M IH0 S D AY2 AH0 G N OW1 S AH0 S
+misdiagnosis(2) M IH0 S D AY2 IH0 G N OW1 S AH0 S
+misdirect M IH0 S D ER0 EH1 K T
+misdirect(2) M IH0 S D IH0 R EH1 K T
+misdirected M IH0 S D ER0 EH1 K T IH0 D
+misdirected(2) M IH0 S D IH0 R EH1 K T IH0 D
 misek M IH1 S EH0 K
 misener M IH1 S IY0 N ER0
 misenheimer M IH1 S IH0 N HH AY0 M ER0
@@ -80087,8 +80179,9 @@ mishoe M IY1 SH UW0
 mishra M IH1 SH R AH0
 misiak M IH1 S IY0 AE0 K
 misiaszek M IH0 S IY0 AA1 SH EH0 K
-misidentification M IH2 S AY0 D EH2 N T IH0 F IH0 K EY1 SH AH0 N
-misidentification(2) M IH2 S AY0 D EH2 N IH0 F IH0 K EY1 SH AH0 N
+misidentification M IH2 S AY0 D EH2 N T AH0 F AH0 K EY1 SH AH0 N
+misidentification(2) M IH2 S AY0 D EH2 N T IH0 F IH0 K EY1 SH AH0 N
+misidentification(3) M IH2 S AY0 D EH2 N IH0 F IH0 K EY1 SH AH0 N
 misidentified M IH0 S AY0 D EH1 N T IH0 F AY2 D
 misidentified(2) M IH0 S AY0 D EH1 N IH0 F AY2 D
 misidentifies M IH0 S AY0 D EH1 N T IH0 F AY2 Z
@@ -80105,7 +80198,8 @@ misinformed M IH0 S IH0 N F AO1 R M D
 misinforming M IH0 S IH0 N F AO1 R M IH0 NG
 misinforms M IH0 S IH2 N F AO1 R M Z
 misinterpret M IH0 S IH0 N T ER1 P R IH0 T
-misinterpretation M IH0 S IH0 N T ER2 P R AH0 T EY1 SH AH0 N
+misinterpretation M IH0 S IH0 N T ER2 P R IH0 T EY1 SH AH0 N
+misinterpretation(2) M IH0 S IH0 N T ER2 P R AH0 T EY1 SH AH0 N
 misinterpreted M IH0 S IH0 N T ER1 P R AH0 T IH0 D
 misinterpreting M IH0 S IH0 N T ER1 P R AH0 T IH0 NG
 misinterprets M IH0 S IH0 N T ER1 P R AH0 T S
@@ -80180,19 +80274,26 @@ misrecognize M IH0 S R EH1 K AH0 G N AY2 Z
 misrecognized M IH0 S R EH1 K AH0 G N AY2 Z D
 misrecognizes M IH0 S R EH1 K AH0 G N AY2 Z IH0 Z
 misrecognizing M IH0 S R EH1 K AH0 G N AY2 Z IH0 NG
-misremember M IH0 S R IY0 M EH1 M B ER0
-misremembered M IH0 S R IY0 M EH1 M B ER0 D
+misremember M IH0 S R IH0 M EH1 M B ER0
+misremember(2) M IH0 S R IY0 M EH1 M B ER0
+misremembered M IH0 S R IH0 M EH1 M B ER0 D
+misremembered(2) M IH0 S R IY0 M EH1 M B ER0 D
 misreport M IH0 S R IH0 P AO1 R T
 misreported M IH0 S R IH0 P AO1 R T IH0 D
-misrepresent M IH0 S R EH2 P R AH0 Z EH1 N T
-misrepresentation M IH0 S R EH2 P R IH0 Z EH0 N T EY1 SH AH0 N
-misrepresentations M IH0 S R EH2 P R IH0 Z EH0 N T EY1 SH AH0 N Z
+misrepresent M IH0 S R EH2 P R IH0 Z EH1 N T
+misrepresent(2) M IH0 S R EH2 P R AH0 Z EH1 N T
+misrepresentation M IH0 S R EH2 P R AH0 Z EH0 N T EY1 SH AH0 N
+misrepresentation(2) M IH0 S R EH2 P R IH0 Z EH0 N T EY1 SH AH0 N
+misrepresentations M IH0 S R EH2 P R AH0 Z EH0 N T EY1 SH AH0 N Z
+misrepresentations(2) M IH0 S R EH2 P R IH0 Z EH0 N T EY1 SH AH0 N Z
 misrepresented M IH2 S R EH0 P R IH0 Z EH1 N T IH0 D
 misrepresented(2) M IH2 S R EH0 P R IH0 Z EH1 N IH0 D
-misrepresenting M IH0 S R EH2 P R AH0 Z EH1 N T IH0 NG
-misrepresenting(2) M IH0 S R EH2 P R AH0 Z EH1 N IH0 NG
-misrepresents M IH0 S R EH2 P R AH0 Z EH1 N T S
-misrepresents(2) M IH0 S R EH2 P R AH0 Z EH1 N S
+misrepresenting M IH0 S R EH2 P R IH0 Z EH1 N T IH0 NG
+misrepresenting(2) M IH0 S R EH2 P R AH0 Z EH1 N T IH0 NG
+misrepresenting(3) M IH0 S R EH2 P R AH0 Z EH1 N IH0 NG
+misrepresents M IH0 S R EH2 P R IH0 Z EH1 N T S
+misrepresents(2) M IH0 S R EH2 P R AH0 Z EH1 N T S
+misrepresents(3) M IH0 S R EH2 P R AH0 Z EH1 N S
 misrule M IH0 S R UW1 L
 miss M IH1 S
 missal M IH1 S AH0 L
@@ -80257,9 +80358,11 @@ misstate M IH0 S S T EY1 T
 misstate(2) M IH0 S T EY1 T
 misstated M IH0 S S T EY1 T IH0 D
 misstated(2) M IH0 S T EY1 T IH0 D
-misstatement M IH0 S T EY1 T M AH0 N T
-misstatements M IH0 S T EY1 T M AH0 N T S
-misstatements(2) M IH0 S T EY1 T M AH0 N S
+misstatement M IH0 S S T EY1 T M AH0 N T
+misstatement(2) M IH0 S T EY1 T M AH0 N T
+misstatements M IH0 S S T EY1 T M AH0 N T S
+misstatements(2) M IH0 S T EY1 T M AH0 N T S
+misstatements(3) M IH0 S T EY1 T M AH0 N S
 misstates M IH0 S S T EY1 T S
 misstates(2) M IH0 S T EY1 T S
 misstating M IH0 S S T EY1 T IH0 NG
@@ -83042,7 +83145,7 @@ naismith N EY1 Z M IH0 TH
 naismith(2) N EY1 S M IH0 TH
 naito N AY1 T OW0
 naive N AY2 IY1 V
-naively N AA0 IY1 V L IY0
+naively N AY2 IY1 V L IY0
 naivete N AA0 IY2 V AH0 T EY1
 najar N AA0 Y AA1 R
 najarian N AH0 JH EH1 R IY0 AH0 N
@@ -84417,7 +84520,7 @@ nfl EH1 N EH2 F EH1 L
 ng EH1 NG
 ng(2) IH1 NG
 ngai G AY1
-ngai(2) EH0 N G AY1
+ngai(2) EH0 NG G AY1
 ngema EH0 NG G EH1 M AA0
 nghi G IY1
 nghi(2) EH0 N G IY1
@@ -85265,16 +85368,20 @@ nonacademic N AA0 N AE2 K AH0 D EH1 M IH0 K
 nonaccrual N AA2 N AH0 K R UW1 AH0 L
 nonaccruing N AA2 N AH0 K R UW1 IH0 NG
 nonaggression N AA2 N AH0 G R EH1 SH AH0 N
-nonagricultural N AA2 N AE2 G R IH0 K AH1 L CH ER0 AH0 L
+nonagricultural N AA2 N AE2 G R AH0 K AH1 L CH ER0 AH0 L
+nonagricultural(2) N AA2 N AE2 G R IH0 K AH1 L CH ER0 AH0 L
 nonalcoholic N AA2 N AE2 L K AH0 HH AA1 L IH0 K
 nonalign N AA1 N AH0 L AY2 N
 nonaligned N AA2 N AH0 L AY1 N D
 nonaligned(2) N AA1 N AH0 L AY2 N D
-nonautomotive N AA2 N AO2 T OW0 M OW1 T IH0 V
+nonautomotive N AA2 N AO2 T AH0 M OW1 T IH0 V
+nonautomotive(2) N AA2 N AO2 T OW0 M OW1 T IH0 V
 nonbank N AA1 N B AE1 NG K
 nonbanking N AA1 N B AE1 NG K IH0 NG
-nonbeliever N AA2 N B AH0 L IY1 V ER0
-nonbelievers N AA2 N B AH0 L IY1 V ER0 Z
+nonbeliever N AA2 N B IH0 L IY1 V ER0
+nonbeliever(2) N AA2 N B AH0 L IY1 V ER0
+nonbelievers N AA2 N B IH0 L IY1 V ER0 Z
+nonbelievers(2) N AA2 N B AH0 L IY1 V ER0 Z
 nonbinding N AA1 N B AY1 N D IH0 NG
 nonbiting N AA0 N B AY1 T IH0 NG
 nonbuilding N AA1 N B IH1 L D IH0 NG
@@ -85290,8 +85397,10 @@ noncombatant N AA2 N K AH0 M B AE1 T AH0 N T
 noncombatants N AA2 N K AH0 M B AE1 T AH0 N T S
 noncommercial N AA1 N K AH0 M ER1 SH AH0 L
 noncommittal N AA1 N K AH0 M IH1 T AH0 L
-noncommunist N AA1 N K AA1 M Y UW0 N IH0 S T
-noncommunists N AA1 N K AA1 M Y UW0 N IH0 S T S
+noncommunist N AA1 NG K AA1 M Y AH0 N IH0 S T
+noncommunist(2) N AA1 N K AA1 M Y UW0 N IH0 S T
+noncommunists N AA1 NG K AA1 M Y AH0 N IH0 S T S
+noncommunists(2) N AA1 N K AA1 M Y UW0 N IH0 S T S
 noncompete N AA0 N K AH0 M P IY1 T
 noncompetitive N AA2 N K AH0 M P EH1 T AH0 T IH0 V
 noncompliance N AA2 N K AH0 M P L AY1 AH0 N S
@@ -85303,14 +85412,17 @@ noncontroversial N AA0 N K AA2 N T R AH0 V ER1 SH AH0 L
 nonconvertible N AA0 N K AH0 N V ER1 T AH0 B AH0 L
 noncore N AA1 N K AO1 R
 noncorporate N AA0 N K AO1 R P R AH0 T
-noncriminal N AA0 N K R IH1 M IH0 N AH0 L
+noncriminal N AA0 NG K R IH1 M AH0 N AH0 L
+noncriminal(2) N AA0 N K R IH1 M IH0 N AH0 L
 noncumulative N AA0 N K Y UW1 M Y AH0 L AH0 T IH0 V
-nondeductible N AA0 N D IH0 D AH1 K T IH0 B AH0 L
+nondeductible N AA0 N D IH0 D AH1 K T AH0 B AH0 L
+nondeductible(2) N AA0 N D IH0 D AH1 K T IH0 B AH0 L
 nondefense N AA0 N D IH0 F EH1 N S
 nondescript N AA1 N D IH0 S K R IH1 P T
 nondirect N AA1 N D ER0 EH1 K T
 nondiscriminate N AA0 N D IH2 S K R IH1 M AH0 N AH0 T
-nondiscrimination N AA0 N D IH2 S K R IH0 M IH0 N EY1 SH AH0 N
+nondiscrimination N AA0 N D IH2 S K R IH0 M AH0 N EY1 SH AH0 N
+nondiscrimination(2) N AA0 N D IH2 S K R IH0 M IH0 N EY1 SH AH0 N
 nondiscriminatory N AA1 N D IH0 S K R IH1 M AH0 N AH0 T AO2 R IY0
 nondollar N AA1 N D AA1 L ER0
 nondurable N AA0 N D UH1 R AH0 B AH0 L
@@ -85320,13 +85432,15 @@ noneconomic N AA2 N EH2 K AH0 N AA1 M IH0 K
 nonelectrical N AA0 N IH0 L EH1 K T R IH0 K AH0 L
 nonemergency N AA2 N IH0 M ER1 JH AH0 N S IY0
 nonentity N AA0 N EH1 N T AH0 T IY0
-nonessential N AA2 N IH0 S EH1 N SH AH0 L
+nonessential N AA2 N EH0 S EH1 N SH AH0 L
+nonessential(2) N AA2 N IH0 S EH1 N SH AH0 L
 nonesuch N AH1 N S AH1 CH
 nonetheless N AH2 N DH AH0 L EH1 S
 nonevent N AA1 N IH0 V EH1 N T
 nonexclusive N AA2 N IH0 K S K L UW1 S IH0 V
 nonexecutive N AA1 N IH0 G Z EH1 K Y AH0 T IH0 V
-nonexistent N AA2 N AH0 G Z IH1 S T AH0 N T
+nonexistent N AA2 N IH0 G Z IH1 S T AH0 N T
+nonexistent(2) N AA2 N AH0 G Z IH1 S T AH0 N T
 nonfarm N AA1 N F AA1 R M
 nonfat N AA1 N F AE1 T
 nonfatal N AA1 N F EY1 T AH0 L
@@ -85335,8 +85449,10 @@ nonfiction N AA0 N F IH1 K SH AH0 N
 nonfinancial N AA0 N F AH0 N AE1 N SH AH0 L
 nonfinancial(2) N AA0 N F AY0 N AE1 N SH AH0 L
 nonfood N AA1 N F UW1 D
-nongovernment N AA0 N G AH1 V ER0 N M AH0 N T
-nongovernmental N AA0 N G AH2 V ER0 N M EH1 N T AH0 L
+nongovernment N AA0 NG G AH1 V ER0 M AH0 N T
+nongovernment(2) N AA0 N G AH1 V ER0 N M AH0 N T
+nongovernmental N AA0 NG G AH2 V ER0 M EH1 N T AH0 L
+nongovernmental(2) N AA0 N G AH2 V ER0 N M EH1 N T AH0 L
 nongreek N AA2 N G R IY1 K
 nonhuman N AA0 N HH Y UW1 M AH0 N
 nonie N AA1 N IY0
@@ -85359,7 +85475,8 @@ nonnatives N AA1 N EY1 T IH0 V Z
 nonnegotiable N AA2 N AH0 G OW1 SH AH0 B AH0 L
 nonnemacher N AA1 N IH0 M AH0 K ER0
 nonnuclear N AA1 N UW1 K L IY2 ER0
-nonoperating N AA1 N AO1 P ER0 EY2 T IH0 NG
+nonoperating N AA1 N AA1 P ER0 EY2 T IH0 NG
+nonoperating(2) N AA1 N AO1 P ER0 EY2 T IH0 NG
 nonpacifist N AA2 N P AE1 S IH0 F IH0 S T
 nonpacifists N AA2 N P AE1 S IH0 F IH0 S T S
 nonpartisan N AA0 N P AA1 R T AH0 Z AH0 N
@@ -85377,7 +85494,8 @@ nonprofessional N AA2 N P R AH0 F EH1 SH AH0 N AH0 L
 nonprofessionals N AA0 N P R AH0 F EH1 SH AH0 N AH0 L Z
 nonprofit N AA0 N P R AA1 F IH0 T
 nonprofits N AA1 N P R AA1 F IH0 T S
-nonproliferation N AA0 N P R AH0 L IH2 F ER0 EY1 SH AH0 N
+nonproliferation N AA0 N P R OW2 L IH2 F ER0 EY1 SH AH0 N
+nonproliferation(2) N AA0 N P R AH0 L IH2 F ER0 EY1 SH AH0 N
 nonpublic N AA0 N P AH1 B L IH0 K
 nonqualified N AA0 N K W AA1 L AH0 F AY2 D
 nonracial N AA0 N R EY1 SH AH0 L
@@ -85385,10 +85503,14 @@ nonrecurring N AA0 N R IH0 K ER1 IH0 NG
 nonrefundable N AA0 N R IH0 F AH1 N D AH0 B AH0 L
 nonregulated N AA0 N R EH1 G Y AH0 L EY2 T IH0 D
 nonreligious N AA2 N R IH0 L IH1 JH AH0 S
-nonrenewable N AA0 N R IY0 N UW1 AH0 B AH0 L
-nonresident N AA0 N R EH1 Z AH0 D AH0 N T
-nonresidential N AA2 N R EH2 Z AH0 D EH1 N SH AH0 L
-nonresidents N AA0 N R EH1 Z AH0 D AH0 N T S
+nonrenewable N AA0 N R IH0 N UW1 AH0 B AH0 L
+nonrenewable(2) N AA0 N R IY0 N UW1 AH0 B AH0 L
+nonresident N AA0 N R EH1 Z IH0 D AH0 N T
+nonresident(2) N AA0 N R EH1 Z AH0 D AH0 N T
+nonresidential N AA2 N R EH2 Z IH0 D EH1 N SH AH0 L
+nonresidential(2) N AA2 N R EH2 Z AH0 D EH1 N SH AH0 L
+nonresidents N AA0 N R EH1 Z IH0 D AH0 N T S
+nonresidents(2) N AA0 N R EH1 Z AH0 D AH0 N T S
 nonresponsive N AA0 N R IH0 S P AA1 N S IH0 V
 nonrestricted N AA0 N R IH0 S T R IH1 K T IH0 D
 nonrestricted(2) N AA0 N R IY0 S T R IH1 K T IH0 D
@@ -85430,7 +85552,8 @@ nonwhite N AA1 N W AY1 T
 nonwhite(2) N AA1 N HH W AY1 T
 nonwhites N AA1 N W AY1 T S
 nonwhites(2) N AA1 N HH W AY1 T S
-nonwoven N AA1 N W OW1 V IH0 N
+nonwoven N AA1 N W OW1 V AH0 N
+nonwoven(2) N AA1 N W OW1 V IH0 N
 nonwovens N AA1 N W OW1 V AH0 N Z
 noodle N UW1 D AH0 L
 noodles N UW1 D AH0 L Z
@@ -86395,7 +86518,8 @@ objection's AH0 B JH EH1 K SH AH0 N Z
 objectionable AH0 B JH EH1 K SH AH0 N AH0 B AH0 L
 objections AH0 B JH EH1 K SH AH0 N Z
 objective AH0 B JH EH1 K T IH0 V
-objectively AA0 B JH EH1 K T IH0 V L IY0
+objectively AH0 B JH EH1 K T IH0 V L IY0
+objectively(2) AA0 B JH EH1 K T IH0 V L IY0
 objectives AH0 B JH EH1 K T IH0 V Z
 objectivity AA2 B JH EH0 K T IH1 V AH0 T IY0
 objector AH0 B JH EH1 K T ER0
@@ -86488,7 +86612,8 @@ obsession AH0 B S EH1 SH AH0 N
 obsessional AH0 B S EH1 SH AH0 N AH0 L
 obsessions AH0 B S EH1 SH AH0 N Z
 obsessive AH0 B S EH1 S IH0 V
-obsessively AA0 B S EH1 S IH0 V L IY0
+obsessively AH0 B S EH1 S IH0 V L IY0
+obsessively(2) AA0 B S EH1 S IH0 V L IY0
 obshchestvennom AA2 B SH AH0 S T V EH1 N AH0 M
 obsidian AH0 B S IH1 D IY0 AH0 N
 obsolescence AA2 B S AH0 L EH1 S AH0 N S
@@ -88721,15 +88846,19 @@ overcharge OW1 V ER0 CH AA2 R JH
 overcharged OW1 V ER0 CH AA1 R JH D
 overcharges OW1 V ER0 CH AA2 R JH IH0 Z
 overcharging OW2 V ER0 CH AA1 R JH IH0 NG
-overclock OW1 V ER0 K L AO1 K
-overclocking OW1 V ER0 K L AO1 K IH0 NG
+overclock OW1 V ER0 K L AA1 K
+overclock(2) OW1 V ER0 K L AO1 K
+overclocking OW1 V ER0 K L AA1 K IH0 NG
+overclocking(2) OW1 V ER0 K L AO1 K IH0 NG
 overcoat OW1 V ER0 K OW2 T
 overcoats OW1 V ER0 K OW2 T S
 overcome OW2 V ER0 K AH1 M
 overcomes OW2 V ER0 K AH1 M Z
 overcoming OW2 V ER0 K AH1 M IH0 NG
-overconfidence OW2 V ER0 K AA1 N F IH0 D AH0 N S
-overconfident OW2 V ER0 K AA1 N F IH0 D AH0 N T
+overconfidence OW2 V ER0 K AA1 N F AH0 D AH0 N S
+overconfidence(2) OW2 V ER0 K AA1 N F IH0 D AH0 N S
+overconfident OW2 V ER0 K AA1 N F AH0 D AH0 N T
+overconfident(2) OW2 V ER0 K AA1 N F IH0 D AH0 N T
 overconsumption OW2 V ER0 K AH0 N S AH1 M P SH AH0 N
 overconsumption(2) OW1 V ER0 K AH0 N S AH2 M P SH AH0 N
 overcook OW2 V ER0 K UH1 K
@@ -88779,10 +88908,14 @@ overestimate OW2 V ER0 EH1 S T AH0 M EY2 T
 overestimated OW2 V ER0 EH1 S T AH0 M EY2 T IH0 D
 overestimates OW2 V ER0 EH1 S T AH0 M EY2 T S
 overestimating OW2 V ER0 EH1 S T AH0 M EY2 T IH0 NG
-overexcite OW2 V ER0 EH0 K S AY1 T
-overexcited OW2 V ER0 EH0 K S AY1 T IH0 D
-overexcites OW2 V ER0 EH0 K S AY1 T S
-overexciting OW2 V ER0 EH0 K S AY1 T IH0 NG
+overexcite OW2 V ER0 IH0 K S AY1 T
+overexcite(2) OW2 V ER0 EH0 K S AY1 T
+overexcited OW2 V ER0 IH0 K S AY1 T IH0 D
+overexcited(2) OW2 V ER0 EH0 K S AY1 T IH0 D
+overexcites OW2 V ER0 IH0 K S AY1 T S
+overexcites(2) OW2 V ER0 EH0 K S AY1 T S
+overexciting OW2 V ER0 IH0 K S AY1 T IH0 NG
+overexciting(2) OW2 V ER0 EH0 K S AY1 T IH0 NG
 overexpansion OW2 V ER0 IH0 K S P AE1 N SH AH0 N
 overexpose OW2 V ER0 IH0 K S P OW1 Z
 overexposed OW2 V ER0 IH0 K S P OW1 Z D
@@ -88879,7 +89012,8 @@ overnight OW1 V ER0 N AY1 T
 overnighter OW2 V ER0 N AY1 T ER0
 overnighters OW2 V ER0 N AY1 T ER0 Z
 overnite OW1 V ER0 N AY1 T
-overoptimism OW2 V ER0 AA1 P T IH0 M IH2 Z AH0 M
+overoptimism OW2 V ER0 AA1 P T AH0 M IH2 Z AH0 M
+overoptimism(2) OW2 V ER0 AA1 P T IH0 M IH2 Z AH0 M
 overpaid OW1 V ER0 P EY1 D
 overpass OW1 V ER0 P AE2 S
 overpasses OW1 V ER0 P AE2 S IH0 Z
@@ -88909,14 +89043,16 @@ overproduce OW1 V ER0 P R AH0 D UW1 S
 overproduced OW1 V ER0 P R AH0 D UW1 S T
 overproducer OW1 V ER0 P R AH0 D UW1 S ER0
 overproducers OW1 V ER0 P R AH0 D UW1 S ER0 Z
-overproducing OW2 V ER0 P R AH0 D Y UW1 S IH0 NG
+overproducing OW2 V ER0 P R AH0 D UW1 S IH0 NG
+overproducing(2) OW2 V ER0 P R AH0 D Y UW1 S IH0 NG
 overproduction OW1 V ER0 P R AH0 D AH1 K SH AH0 N
 overprotect OW2 V ER0 P R AH0 T EH1 K T
 overprotected OW2 V ER0 P R AH0 T EH1 K T IH0 D
 overprotection OW2 V ER0 P R AH0 T EH1 K SH AH0 N
 overprotective OW2 V ER0 P R AH0 T EH1 K T IH0 V
 overqualified OW1 V ER0 K W AA2 L AH0 F AY2 D
-overqualify OW1 V ER0 K W AA2 L IH0 F AY2
+overqualify OW1 V ER0 K W AA2 L AH0 F AY2
+overqualify(2) OW1 V ER0 K W AA2 L IH0 F AY2
 overran OW1 V ER0 R AE1 N
 overrate OW2 V ER0 R EY1 T
 overrated OW2 V ER0 R EY1 T IH0 D
@@ -88938,8 +89074,10 @@ overregulates OW1 V ER0 R EH1 G Y AH0 L EY2 T S
 overregulation OW2 V ER0 R EH2 G Y AH0 L EY1 SH AH0 N
 overreliance OW2 V ER0 R IH0 L AY1 AH0 N S
 overreliance(2) OW1 V ER0 R IH0 L AY2 AH0 N S
-overrepresent OW1 V ER0 R EH2 P R AH0 Z EH1 N T
-overrepresented OW1 V ER0 R EH2 P R AH0 Z EH1 N T IH0 D
+overrepresent OW1 V ER0 R EH2 P R IH0 Z EH1 N T
+overrepresent(2) OW1 V ER0 R EH2 P R AH0 Z EH1 N T
+overrepresented OW1 V ER0 R EH2 P R IH0 Z EH1 N T IH0 D
+overrepresented(2) OW1 V ER0 R EH2 P R AH0 Z EH1 N T IH0 D
 overridden OW1 V ER0 R IH1 D AH0 N
 override OW1 V ER0 R AY2 D
 overrides OW1 V ER0 R AY2 D Z
@@ -88973,7 +89111,8 @@ oversell OW1 V ER0 S EH2 L
 overselling OW2 V ER0 S EH1 L IH0 NG
 overselling(2) OW1 V ER0 S EH2 L IH0 NG
 oversensitive OW2 V ER0 S EH1 N S AH0 T IH0 V
-oversensitivity OW2 V ER0 S EH0 N S AH0 T IH1 V AH0 T IY0
+oversensitivity OW2 V ER0 S EH0 N S IH0 T IH1 V AH0 T IY0
+oversensitivity(2) OW2 V ER0 S EH0 N S AH0 T IH1 V AH0 T IY0
 overshadow OW1 V ER0 SH AE1 D OW0
 overshadowed OW2 V ER0 SH AE1 D OW0 D
 overshadowing OW1 V ER0 SH AE1 D OW0 IH0 NG
@@ -88983,10 +89122,14 @@ overshooting OW2 V ER0 SH UW1 T IH0 NG
 overshooting(2) OW1 V ER0 SH UW2 T IH0 NG
 overshot OW1 V ER0 SH AA2 T
 oversight OW1 V ER0 S AY2 T
-oversimplification OW2 V ER0 S IH2 M P L IH0 F IH0 K EY1 SH AH0 N
-oversimplified OW0 V ER0 S IH1 M P L IH0 F AY2 D
-oversimplify OW0 V ER0 S IH1 M P L IH0 F AY2
-oversimplifying OW0 V ER0 S IH1 M P L IH0 F AY2 IH0 NG
+oversimplification OW2 V ER0 S IH2 M P L AH0 F IH0 K EY1 SH AH0 N
+oversimplification(2) OW2 V ER0 S IH2 M P L IH0 F IH0 K EY1 SH AH0 N
+oversimplified OW0 V ER0 S IH1 M P L AH0 F AY2 D
+oversimplified(2) OW0 V ER0 S IH1 M P L IH0 F AY2 D
+oversimplify OW0 V ER0 S IH1 M P L AH0 F AY2
+oversimplify(2) OW0 V ER0 S IH1 M P L IH0 F AY2
+oversimplifying OW0 V ER0 S IH1 M P L AH0 F AY2 IH0 NG
+oversimplifying(2) OW0 V ER0 S IH1 M P L IH0 F AY2 IH0 NG
 oversize OW2 V ER0 S AY1 Z
 oversized OW1 V ER0 S AY2 Z D
 oversizes OW2 V ER0 S AY1 Z IH0 Z
@@ -90334,8 +90477,8 @@ particles(2) P AA1 R T IH0 K AH0 L Z
 particular P ER0 T IH1 K Y AH0 L ER0
 particular(2) P AA2 R T IH1 K Y AH0 L ER0
 particularity P ER0 T IH2 K Y AH0 L AE1 R AH0 T IY0
-particularly P AA2 R T IH1 K Y AH0 L ER0 L IY0
-particularly(2) P ER0 T IH1 K Y AH0 L ER0 L IY0
+particularly P ER0 T IH1 K Y AH0 L ER0 L IY0
+particularly(2) P AA2 R T IH1 K Y AH0 L ER0 L IY0
 particulars P ER0 T IH1 K Y AH0 L ER0 Z
 particulate P ER0 T IH1 K Y AH0 L AH0 T
 particulates P AA2 R T IH1 K Y AH0 L AH0 T S
@@ -91643,8 +91786,9 @@ perfectionism P ER0 F EH1 K SH AH0 N IH2 Z AH0 M
 perfectionist P ER0 F EH1 K SH AH0 N IH0 S T
 perfectionist(2) P ER0 F EH1 K SH AH0 N AH0 S T
 perfectionists P ER0 F EH1 K SH AH0 N AH0 S T S
-perfectly P ER1 F AH0 K T L IY0
-perfectly(2) P ER1 F AH0 K L IY0
+perfectly P ER1 F EH1 K T L IY0
+perfectly(2) P ER1 F AH0 K T L IY0
+perfectly(3) P ER1 F AH0 K L IY0
 perfetti P ER0 F EH1 T IY0
 perfetto P ER0 F EH1 T OW0
 perfidy P ER1 F IH0 D IY0
@@ -94027,7 +94171,8 @@ pocket P AA1 K IH0 T
 pocketbook P AA1 K AH0 T B UH2 K
 pocketbooks P AA1 K AH0 T B UH2 K S
 pocketed P AA1 K AH0 T IH0 D
-pocketful P AA1 K AH0 T F UH2 L
+pocketful P AA1 K IH0 T F UH2 L
+pocketful(2) P AA1 K AH0 T F UH2 L
 pocketing P AA1 K AH0 T IH0 NG
 pockets P AA1 K AH0 T S
 pocklington P AA1 K L IH0 NG T AH0 N
@@ -95312,7 +95457,8 @@ preble P R EH1 B AH0 L
 prebon P R IY1 B AA0 N
 precambrian P R IY0 K AE1 M B R IY0 AH0 N
 precancerous P R IY0 K AE1 N S ER0 AH0 S
-precarious P R IY0 K EH1 R IY0 AH0 S
+precarious P R IH0 K EH1 R IY0 AH0 S
+precarious(2) P R IY0 K EH1 R IY0 AH0 S
 precariously P R IH0 K EH1 R IY0 AH0 S L IY0
 precast P R IY0 K AE1 S T
 precaution P R IY0 K AO1 SH AH0 N
@@ -95350,7 +95496,8 @@ precipitated P R IH0 S IH1 P IH0 T EY2 T IH0 D
 precipitating P R IH0 S IH1 P AH0 T EY2 T IH0 NG
 precipitation P R IH0 S IH2 P IH0 T EY1 SH AH0 N
 precipitous P R IH0 S IH1 P IH0 T AH0 S
-precipitously P R IY2 S IH1 P IH0 T AH0 S L IY0
+precipitously P R IH0 S IH1 P IH0 T AH0 S L IY0
+precipitously(2) P R IY2 S IH1 P IH0 T AH0 S L IY0
 precis P R EY1 S IY2
 precise P R IH0 S AY1 S
 precise(2) P R IY0 S AY1 S
@@ -96466,7 +96613,8 @@ progresses(2) P R OW0 G R EH1 S IH0 Z
 progressing P R AH0 G R EH1 S IH0 NG
 progression P R AH0 G R EH1 SH AH0 N
 progressive P R AH0 G R EH1 S IH0 V
-progressively P R AA0 G R EH1 S IH0 V L IY0
+progressively P R AH0 G R EH1 S IH0 V L IY0
+progressively(2) P R AA0 G R EH1 S IH0 V L IY0
 progressives P R AA0 G R EH1 S IH0 V Z
 progressivity P R AA2 G R EH0 S IH1 V AH0 T IY0
 prohaska P R AH0 HH AA1 S K AH0
@@ -99470,8 +99618,8 @@ reassure R IY2 AH0 SH UH1 R
 reassured R IY2 AH0 SH UH1 R D
 reassures R IY2 AH0 SH UH1 R Z
 reassuring R IY2 AH0 SH UH1 R IH0 NG
-reassuringly R IY0 AH0 SH ER1 IH0 NG L IY0
-reassuringly(2) R IY0 AH0 SH UH1 R IH0 NG L IY0
+reassuringly R IY2 AH0 SH UH1 R IH0 NG L IY0
+reassuringly(2) R IY0 AH0 SH ER1 IH0 NG L IY0
 reatta R IY2 AA1 T AH0
 reattach R IY1 AH0 T AE1 CH
 reattached R IY1 AH0 T AE1 CH T
@@ -99577,12 +99725,12 @@ recalculate R IY0 K AE1 L K Y AH0 L EY2 T
 recalculated R IY0 K AE1 L K Y AH0 L EY2 T IH0 D
 recalculating R IY0 K AE1 L K Y AH0 L EY2 T IH0 NG
 recalculation R IY0 K AE2 L K Y AH0 L EY1 SH AH0 N
-recall R IY1 K AO2 L
-recall(2) R IH0 K AO1 L
+recall R IH0 K AO1 L
+recall(2) R IY1 K AO2 L
 recalled R IH0 K AO1 L D
 recalling R IH0 K AO1 L IH0 NG
-recalls R IY1 K AO2 L Z
-recalls(2) R IH0 K AO1 L Z
+recalls R IH0 K AO1 L Z
+recalls(2) R IY1 K AO2 L Z
 recant R IY0 K AE1 N T
 recantation R EH2 K AH0 N T EY1 SH AH0 N
 recantation(2) R IY0 K AE0 N T EY1 SH AH0 N
@@ -101486,9 +101634,11 @@ rephrase R IY0 F R EY1 Z
 repinski R IH0 P IH1 N S K IY0
 repka R EH1 P K AH0
 repko R EH1 P K OW0
-replace R IY2 P L EY1 S
+replace R IH0 P L EY1 S
+replace(2) R IY2 P L EY1 S
 replaceable R IY2 P L EY1 S AH0 B AH0 L
-replaced R IY2 P L EY1 S T
+replaced R IH0 P L EY1 S T
+replaced(2) R IY2 P L EY1 S T
 replacement R IH0 P L EY1 S M AH0 N T
 replacements R IY0 P L EY1 S M AH0 N T S
 replaces R IH0 P L EY1 S IH0 Z
@@ -101535,8 +101685,8 @@ report's R IY0 P AO1 R T S
 report's(2) R IH0 P AO1 R T S
 reportable R IH0 P AO1 R T AH0 B AH0 L
 reportage R IH0 P AO1 R T IH0 JH
-reported R IY2 P AO1 R T IH0 D
-reported(2) R IH0 P AO1 R T IH0 D
+reported R IH0 P AO1 R T IH0 D
+reported(2) R IY2 P AO1 R T IH0 D
 reportedly R IH0 P AO1 R T AH0 D L IY0
 reportedly(2) R IY0 P AO1 R T AH0 D L IY0
 reporter R IH0 P AO1 R T ER0
@@ -101573,7 +101723,8 @@ reprehensible R EH2 P R IH0 HH EH1 N S AH0 B AH0 L
 represent R EH2 P R IH0 Z EH1 N T
 representation R EH2 P R AH0 Z EH0 N T EY1 SH AH0 N
 representational R EH2 P R AH0 Z AH0 N T EY1 SH AH0 N AH0 L
-representations R EH2 P R AH0 Z AH0 N T EY1 SH AH0 N Z
+representations R EH2 P R AH0 Z EH0 N T EY1 SH AH0 N Z
+representations(2) R EH2 P R AH0 Z AH0 N T EY1 SH AH0 N Z
 representative R EH2 P R AH0 Z EH1 N T AH0 T IH0 V
 representative(2) R EH2 P R IH0 Z EH1 N T AH0 T IH0 V
 representative(3) R EH2 P R AH0 Z EH1 N AH0 T IH0 V
@@ -101692,9 +101843,9 @@ requests(2) R IY0 K W EH1 S T S
 requests(3) R IH0 K W EH1 S
 requests(4) R IY0 K W EH1 S
 requiem R EH1 K W IY0 AH0 M
-require R IY2 K W AY1 ER0
-require(2) R IY0 K W AY1 R
-require(3) R IH0 K W AY1 ER0
+require R IH0 K W AY1 ER0
+require(2) R IY2 K W AY1 ER0
+require(3) R IY0 K W AY1 R
 required R IY0 K W AY1 ER0 D
 required(2) R IY0 K W AY1 R D
 requirement R IH0 K W AY1 R M AH0 N T
@@ -102313,7 +102464,8 @@ retrofitting R EH1 T R OW0 F IH2 T IH0 NG
 retrograde R EH1 T R AH0 G R EY2 D
 retrospect R EH1 T R AH0 S P EH2 K T
 retrospective R EH2 T R AH0 S P EH1 K T IH0 V
-retrospectively R EH2 T R OW0 S P EH1 K T IH0 V L IY0
+retrospectively R EH2 T R AH0 S P EH1 K T IH0 V L IY0
+retrospectively(2) R EH2 T R OW0 S P EH1 K T IH0 V L IY0
 retrovir R EH1 T R OW0 V IH2 R
 retrovirus R EH2 T R OW0 V AY1 R AH0 S
 retroviruses R EH2 T R OW0 V AY1 R AH0 S IH0 Z
@@ -109293,7 +109445,7 @@ semi-human S EH2 M IY0 HH Y UW1 M AH0 N
 semiannual S EH2 M IY0 AE1 N Y AH0 W AH0 L
 semiannual(2) S EH2 M AY0 AE1 N Y AH0 W AH0 L
 semiannual(3) S EH2 M AH0 AE1 N Y AH0 W AH0 L
-semiannually S EH2 M IY0 AE1 N UW0 AH0 L IY0
+semiannually S EH2 M IY0 AE1 N Y UW0 AH0 L IY0
 semiannually(2) S EH2 M AY0 AE1 N UW0 AH0 L IY0
 semiannually(3) S EH2 M IY0 AE1 N UW0 L IY0
 semiannually(4) S EH2 M AY0 AE1 N UW0 L IY0
@@ -118498,8 +118650,10 @@ superheterodyne S UW2 P ER0 HH EH1 T ER0 AH0 D AY2 N
 superhighway S UW2 P ER0 HH AY1 W EY2
 superhighways S UW2 P ER0 HH AY1 W EY2 Z
 superhuman S UW2 P ER0 HH Y UW1 M AH0 N
-superimpose S UW2 P ER0 AH0 M P OW1 Z
-superimposed S UW2 P ER0 AH0 M P OW1 Z D
+superimpose S UW2 P ER0 IH2 M P OW1 Z
+superimpose(2) S UW2 P ER0 AH0 M P OW1 Z
+superimposed S UW2 P ER0 IH2 M P OW1 Z D
+superimposed(2) S UW2 P ER0 AH0 M P OW1 Z D
 superintendant S UW2 P ER0 AH0 N T EH1 N D AH0 N T
 superintendant(2) S UW2 P ER0 IH0 N T EH1 N D AH0 N T
 superintendent S UW2 P ER0 AH0 N T EH1 N D AH0 N T
@@ -118573,7 +118727,8 @@ supervisors' S UW1 P ER0 V AY2 Z ER0 Z
 supervisory S UW2 P ER0 V AY1 Z ER0 IY0
 supervoting S UW2 P ER0 V OW1 T IH0 NG
 superwoman S UW1 P ER0 W UH2 M AH0 N
-superwomen S UW1 P ER0 W IH2 M IH0 N
+superwomen S UW1 P ER0 W IH2 M AH0 N
+superwomen(2) S UW1 P ER0 W IH2 M IH0 N
 superx S UW1 P ER0 EH2 K S
 supine S AH0 P AY1 N
 supine(2) S UW1 P AY0 N
@@ -118641,7 +118796,7 @@ supremacists S UW0 P R EH1 M AH0 S IH0 S T S
 supremacy S AH0 P R EH1 M AH0 S IY0
 supreme S AH0 P R IY1 M
 supreme(2) S ER0 P R IY1 M
-supremely S UW0 P R IY1 M AH0 L IY0
+supremely S AH0 P R IY1 M L IY0
 supremes S UW0 P R IY1 M Z
 suprenant S UW0 P R EY1 N AH0 N T
 suprisingly S ER2 P R AY1 Z IH0 NG L IY0
@@ -125582,12 +125737,14 @@ unalloyed AH2 N AH0 L OY1 D
 unalterable AH0 N AO1 L T ER0 AH0 B AH0 L
 unalterably AH0 N AO1 L T ER0 AH0 B L IY0
 unaltered AH0 N AO1 L T ER0 D
-unambiguous AH2 N AE0 M B IH1 G Y AH0 W AH0 S
+unambiguous AH2 N AE0 M B IH1 G Y UW0 AH0 S
+unambiguous(2) AH2 N AE0 M B IH1 G Y AH0 W AH0 S
 unambiguously AH0 N AE0 M B IH1 G Y UW0 AH0 S L IY0
 unamended AH0 N AH0 M EH1 N D IH0 D
 unamerican AH0 N AH0 M EH1 R IH0 K AH0 N
 unamortized AH0 N AE1 M ER0 T AY2 Z D
-unangst AO1 N AH0 NG S T
+unangst AO1 N AA1 NG K S T
+unangst(2) AO1 N AH0 NG S T
 unanimity Y UW2 N AH0 N IH1 M AH0 T IY0
 unanimity(2) Y UW2 N AH0 N IH1 M IH0 T IY0
 unanimous Y UW0 N AE1 N AH0 M AH0 S
@@ -125615,7 +125772,8 @@ unattainable AH2 N AH0 T EY1 N AH0 B AH0 L
 unattended AH0 N AH0 T EH1 N D IH0 D
 unattractive AH2 N AH0 T R AE1 K T IH0 V
 unaudited AH0 N AO1 D AH0 T IH0 D
-unauthentic AH2 N AO0 TH EH1 N T IH0 K
+unauthentic AH2 N AH0 TH EH1 N T IH0 K
+unauthentic(2) AH2 N AO0 TH EH1 N T IH0 K
 unauthorized AH0 N AO1 TH ER0 AY2 Z D
 unavailability AH0 N AH0 V EY2 L AH0 B IH1 L AH0 T IY0
 unavailable AH2 N AH0 V EY1 L AH0 B AH0 L
@@ -125652,8 +125810,8 @@ unbound AH0 N B AW1 N D
 unbounded AH0 N B AW1 N D IH0 D
 unbowed AH0 N B AW1 D
 unbowed(2) AH0 N B OW1 D
-unbox AH0 N B AO1 K S
-unboxing AH0 N B AO1 K S IH2 NG
+unbox AH2 N B AA1 K S
+unboxing AH2 N B AA1 K S IH2 NG
 unbranded AH0 N B R AE1 N D IH0 D
 unbreakability AH0 N B R EY2 K AH0 B IH1 L AH0 T IY0
 unbreakable AH0 N B R EY1 K AH0 B AH0 L
@@ -125744,7 +125902,8 @@ unconstitutionally(2) AH2 N K AA2 N S T AH0 T UW1 SH N AH0 L IY0
 unconstrained AH2 N K AH0 N S T R EY1 N D
 uncontaminated AH2 N K AH0 N T AE1 M AH0 N EY2 T IH0 D
 uncontested AH2 N K AH0 N T EH1 S T IH0 D
-uncontradicted AH2 N K AO0 N T R AH0 D IH1 K T IH0 D
+uncontradicted AH2 N K AA2 N T R AH0 D IH1 K T IH0 D
+uncontradicted(2) AH2 N K AO0 N T R AH0 D IH1 K T IH0 D
 uncontrollable AH2 N K AH0 N T R OW1 L AH0 B AH0 L
 uncontrollably AH2 N K AH0 N T R OW1 L AH0 B L IY0
 uncontrolled AH2 N K AH0 N T R OW1 L D
@@ -125773,7 +125932,8 @@ uncritically AH0 N K R IH1 T IH0 K AH0 L IY0
 uncritically(2) AH0 N K R IH1 T IH0 K L IY0
 unctad AH1 N K T AE2 D
 unctuous AH1 NG CH W AH0 S
-uncured AH2 N K Y ER1 D
+uncured AH2 N K Y UH1 R D
+uncured(2) AH2 N K Y ER1 D
 uncut AH2 N K AH1 T
 und AH1 N D
 undamaged AH2 N D AE1 M AH0 JH D
@@ -125822,9 +125982,12 @@ underdevelopment AH2 N D ER0 D AH0 V EH1 L AH0 P M AH0 N T
 underdog AH1 N D ER0 D AO2 G
 underdogs AH1 N D ER0 D AO2 G Z
 underdown AH1 N D ER0 D AW2 N
-underemploy AH1 N D ER0 IH0 M P L OY1
-underemployed AH1 N D ER0 IH0 M P L OY1 D
-underemployment AH2 N D ER0 IH0 M P L OY1 M AH0 N T
+underemploy AH1 N D ER0 EH0 M P L OY1
+underemploy(2) AH1 N D ER0 IH0 M P L OY1
+underemployed AH1 N D ER0 EH0 M P L OY1 D
+underemployed(2) AH1 N D ER0 IH0 M P L OY1 D
+underemployment AH1 N D ER0 EH0 M P L OY1 M AH0 N T
+underemployment(2) AH2 N D ER0 IH0 M P L OY1 M AH0 N T
 underestimate AH1 N D ER0 EH1 S T AH0 M EY2 T
 underestimate(2) AH1 N D ER0 EH1 S T AH0 M AH0 T
 underestimated AH1 N D ER0 EH1 S T AH0 M EY2 T IH0 D
@@ -125853,8 +126016,10 @@ underground AH1 N D ER0 G R AW2 N D
 undergrowth AH1 N D ER0 G R OW2 TH
 underhanded AH1 N D ER0 HH AE1 N D IH0 D
 underhill AH1 N D ER0 HH IH2 L
-underinsure AH2 N D ER0 IH0 N SH AO1 R
-underinsured AH2 N D ER0 IH0 N SH AO1 R D
+underinsure AH2 N D ER0 IH0 N SH UH1 R
+underinsure(2) AH2 N D ER0 IH0 N SH AO1 R
+underinsured AH2 N D ER0 IH0 N SH UH1 R D
+underinsured(2) AH2 N D ER0 IH0 N SH AO1 R D
 underkoffler AH1 N D ER0 K AO2 F L ER0
 underlie AH2 N D ER0 L AY1
 underlies AH2 N D ER0 L AY1 Z
@@ -125904,7 +126069,8 @@ underpriced AH2 N D ER0 P R AY1 S T
 underpriced(2) AH1 N D ER0 P R AY2 S T
 underpricing AH2 N D ER0 P R AY1 S IH0 NG
 underpricing(2) AH1 N D ER0 P R AY2 S IH0 NG
-underprivileged AH1 N D ER0 P R IH1 V L AH0 JH D
+underprivileged AH1 N D ER0 P R IH1 V L IH0 JH D
+underprivileged(2) AH1 N D ER0 P R IH1 V L AH0 JH D
 underrate AH2 N D ER0 R EY1 T
 underrated AH2 N D ER0 R EY1 T IH0 D
 underreport AH2 N D ER0 R IH0 P AO1 R T
@@ -126015,12 +126181,15 @@ undetermining AH2 N D IH0 T ER1 M IH0 N IH0 NG
 undetermining(2) AH2 N D IY0 T ER1 M AH0 N IH0 NG
 undeterred AH2 N D IH0 T ER1 D
 undeveloped AH2 N D IH0 V EH1 L AH0 P T
-undiagnosed AH0 N D AY1 AE0 G N OW0 S T
+undiagnosed AH2 N D AY1 AH0 G N OW0 S T
+undiagnosed(2) AH0 N D AY1 AE0 G N OW0 S T
 undid AH2 N D IH1 D
 undifferentiated AH0 N D IH0 F ER0 EH1 N SH IY0 EY2 T IH0 D
 undignified AH0 N D IH1 G N IH0 F AY2 D
-undilute AH2 N D AH0 L UW1 T
-undiluted AH2 N D AH0 L UW1 T IH0 D
+undilute AH2 N D AY0 L UW1 T
+undilute(2) AH2 N D AH0 L UW1 T
+undiluted AH2 N D AY0 L UW1 T IH0 D
+undiluted(2) AH2 N D AH0 L UW1 T IH0 D
 undiminished AH2 N D AH0 M IH1 N IH0 SH T
 undine AH1 N D IY2 N
 undiplomatic AH0 N D IH2 P L AH0 M AE1 T IH0 K
@@ -126031,9 +126200,11 @@ undiscovered AH2 N D IH0 S K AH1 V ER0 D
 undisguised AH2 N D IH0 S G AY1 Z D
 undisputed AH2 N D IH0 S P Y UW1 T IH0 D
 undistinguished AH2 N D IH0 S T IH1 NG G W IH0 SH T
-undistributed AH2 N D IH0 S T R IH1 B Y UW0 T IH0 D
+undistributed AH2 N D IH0 S T R IH1 B Y AH0 T IH0 D
+undistributed(2) AH2 N D IH0 S T R IH1 B Y UW0 T IH0 D
 undisturbed AH2 N D IH0 S T ER1 B D
-undiversified AH2 N D IH0 V ER1 S IH0 F AY2 D
+undiversified AH2 N D AY0 V ER1 S AH0 F AY2 D
+undiversified(2) AH2 N D IH0 V ER1 S IH0 F AY2 D
 undivided AH2 N D AH0 V AY1 D IH0 D
 undo AH0 N D UW1
 undock AH0 N D AA1 K
@@ -126069,12 +126240,16 @@ unedited AH0 N EH1 D AH0 T IH0 D
 uneducated AH0 N EH1 JH UH0 K EY2 T IH0 D
 unelectable AH2 N IH0 L EH1 K T AH0 B AH0 L
 unelected AH2 N IH0 L EH1 K T IH0 D
-unemotional AH2 N IY0 M OW1 SH AH0 N AH0 L
-unemotional(2) AH2 N AH0 M OW1 SH AH0 N AH0 L
-unemploy AH0 N IH0 M P L OY1
-unemployable AH0 N IH0 M P L OY1 AH0 B AH0 L
+unemotional AH2 N IH0 M OW1 SH AH0 N AH0 L
+unemotional(2) AH2 N IY0 M OW1 SH AH0 N AH0 L
+unemotional(3) AH2 N AH0 M OW1 SH AH0 N AH0 L
+unemploy AH2 N EH0 M P L OY1
+unemploy(2) AH0 N IH0 M P L OY1
+unemployable AH2 N EH0 M P L OY1 AH0 B AH0 L
+unemployable(2) AH0 N IH0 M P L OY1 AH0 B AH0 L
 unemployed AH2 N EH0 M P L OY1 D
-unemployment AH2 N IH0 M P L OY1 M AH0 N T
+unemployment AH2 N EH0 M P L OY1 M AH0 N T
+unemployment(2) AH2 N IH0 M P L OY1 M AH0 N T
 unencumber AH2 N EH0 N K AH1 M B ER0
 unencumbered AH2 N EH0 N K AH1 M B ER0 D
 unending AH0 N EH1 N D IH0 NG
@@ -126090,14 +126265,16 @@ unequaled AH0 N IY1 K W AH2 L D
 unequivocably AH0 N IH0 K W IH1 V AH0 K AH0 B L IY0
 unequivocal AH2 N IH0 K W IH1 V AH0 K AH0 L
 unequivocal(2) AH2 N IY0 K W IH1 V AH0 K AH0 L
-unequivocally AH2 N IY0 K W IH1 V AH0 K AH0 L IY0
-unequivocally(2) AH2 N IY0 K W IH1 V AH0 K L IY0
+unequivocally AH2 N IH0 K W IH1 V AH0 K AH0 L IY0
+unequivocally(2) AH2 N IY0 K W IH1 V AH0 K AH0 L IY0
+unequivocally(3) AH2 N IY0 K W IH1 V AH0 K L IY0
 unesco Y UW0 N EH1 S K OW2
 unethical AH0 N EH1 TH IH0 K AH0 L
 unethically AH0 N EH1 TH IH0 K L IY0
 uneven AH0 N IY1 V AH0 N
 unevenly AH0 N IY1 V AH0 N L IY0
-uneventful AH2 N IY0 V EH1 N T F AH0 L
+uneventful AH2 N IH0 V EH1 N T F AH0 L
+uneventful(2) AH2 N IY0 V EH1 N T F AH0 L
 unexciting AH0 N IH0 K S AY1 T IH0 NG
 unexercised AH0 N EH1 K S ER0 S AY2 Z D
 unexpected AH2 N IH0 K S P EH1 K T IH0 D
@@ -126144,9 +126321,10 @@ unfolds AH0 N F OW1 L D Z
 unforeseeable AH2 N F AO0 R S IY1 AH0 B AH0 L
 unforeseen AH2 N F AO0 R S IY1 N
 unforgettable AH2 N F ER0 G EH1 T AH0 B AH0 L
-unforgivable AH2 N F AO0 R G IH1 V AH0 B AH0 L
-unforgiven AH2 N F AO0 R G IH1 V AH0 N
-unforgiven(2) AH2 N F ER0 G IH1 V AH0 N
+unforgivable AH2 N F ER0 G IH1 V AH0 B AH0 L
+unforgivable(2) AH2 N F AO0 R G IH1 V AH0 B AH0 L
+unforgiven AH2 N F ER0 G IH1 V AH0 N
+unforgiven(2) AH2 N F AO0 R G IH1 V AH0 N
 unforgiving AH0 N F ER0 G IH1 V IH0 NG
 unformed AH0 N F AO1 R M D
 unfortunate AH0 N F AO1 R CH AH0 N AH0 T
@@ -126237,7 +126415,8 @@ unilaterally(2) Y UW2 N AH0 L AE1 T R AH0 L IY0
 unilever Y UW2 N IH0 L IY1 V ER0
 unilever's Y UW2 N IH0 L IY1 V ER0 Z
 unimaginable AH2 N IH0 M AE1 JH IH0 N AH0 B AH0 L
-unimaginative AH0 N IH0 M AE1 JH IH2 N AH0 T IH0 V
+unimaginative AH2 N IH0 M AE1 JH AH0 N AH0 T IH0 V
+unimaginative(2) AH0 N IH0 M AE1 JH IH2 N AH0 T IH0 V
 unimagined AH2 N IH0 M AE1 JH AH0 N D
 unimate Y UW1 N IH0 M EY2 T
 unimation Y UW2 N IH0 M EY1 SH AH0 N
@@ -126274,11 +126453,13 @@ uninterested AH0 N IH1 N T R AH0 S T IH0 D
 uninteresting AH0 N IH1 N T R AH0 S T IH0 NG
 uninterrupted AH2 N IH0 N T ER0 AH1 P T IH0 D
 uninterrupted(2) AH2 N IH0 N ER0 AH1 P T IH0 D
-uninterruptible AH0 N IH0 N T ER0 AH1 P T AH0 B AH0 L
-uninterruptible(2) AH0 N IH0 N ER0 AH1 P T AH0 B AH0 L
+uninterruptible AH2 N IH2 N T ER0 R AH1 P T IH0 B AH0 L
+uninterruptible(2) AH0 N IH0 N T ER0 AH1 P T AH0 B AH0 L
+uninterruptible(3) AH0 N IH0 N ER0 AH1 P T AH0 B AH0 L
 uninvited AH2 N IH0 N V AY1 T IH0 D
 uninviting AH2 N IH0 N V AY1 T IH0 NG
-uninvolved AH0 N IH0 N V AO1 L V D
+uninvolved AH2 N IH0 N V AA1 L V D
+uninvolved(2) AH0 N IH0 N V AO1 L V D
 union Y UW1 N Y AH0 N
 union's Y UW1 N Y AH0 N Z
 uniondale Y UW1 N Y AH0 N D EY2 L
@@ -126477,14 +126658,16 @@ unpressurized AH0 N P R EH1 SH ER0 AY0 Z D
 unpretentious AH2 N P R IY0 T EH1 N SH AH0 S
 unprincipled AH0 N P R IH1 N S AH0 P AH0 L D
 unprintable AH0 N P R IH1 N T AH0 B AH0 L
-unprocessed AH0 N P R AO1 S EH2 S T
+unprocessed AH2 N P R AA1 S EH2 S T
+unprocessed(2) AH0 N P R AO1 S EH2 S T
 unproductive AH2 N P R AH0 D AH1 K T IH0 V
 unprofessional AH2 N P R AH0 F EH1 SH AH0 N AH0 L
 unprofitability AH0 N P R AA2 F IH0 T AH0 B IH1 L AH0 T IY0
 unprofitable AH0 N P R AA1 F IH0 T AH0 B AH0 L
 unprofor AH1 N P R OW0 F AO2 R
 unprofor's AH1 N P R OW0 F AO2 R Z
-unpromising AH0 N P R AO1 M IH0 S IH0 NG
+unpromising AH2 N P R AA1 M AH0 S IH0 NG
+unpromising(2) AH0 N P R AO1 M IH0 S IH0 NG
 unprotected AH2 N P R AH0 T EH1 K T IH0 D
 unproved AH0 N P R UW1 V D
 unproven AH0 N P R UW1 V AH0 N
@@ -126511,35 +126694,45 @@ unread AH0 N R EH1 D
 unreadable AH0 N R IY1 D AH0 B AH0 L
 unreadable(2) AH1 N R IY1 D AH0 B AH0 L
 unreal AH0 N R IY1 L
-unrealistic AH0 N R IY2 L IH1 S T IH0 K
+unrealistic AH2 N R IY2 AH0 L IH1 S T IH0 K
+unrealistic(2) AH0 N R IY2 L IH1 S T IH0 K
 unrealistically AH0 N R IY2 AH0 L IH1 S T IH0 K L IY0
 unreality AH2 N R IY0 AE1 L AH0 T IY0
 unrealized AH0 N R IY1 AH0 L AY2 Z D
-unreasonable AH0 N R IY1 Z N AH0 B AH0 L
+unreasonable AH2 N R IY1 Z AH0 N AH0 B AH0 L
+unreasonable(2) AH0 N R IY1 Z N AH0 B AH0 L
 unreasonably AH0 N R IY1 Z AH0 N AH0 B L IY0
-unreasoning AH0 N R IY1 Z N IH0 NG
+unreasoning AH2 N R IY1 Z AH0 N IH0 NG
+unreasoning(2) AH0 N R IY1 Z N IH0 NG
 unreceptive AH0 N R IH0 S EH1 P T IH0 V
 unrecognizable AH0 N R EH2 K AH0 G N AY1 Z AH0 B AH0 L
 unrecognized AH0 N R EH1 K AH0 G N AY2 Z D
 unreconciled AH0 N R EH1 K AH0 N S AY2 L D
 unreconstructed AH2 N R IY0 K AH0 N S T R AH1 K T IH0 D
 unrecorded AH2 N R IH0 K AO1 R D IH0 D
-unredeemed AH2 N R IY0 D IY1 M D
-unrefined AH2 N R IY0 F AY1 N D
-unrefuted AH2 N R IY0 F Y UW1 T IH0 D
+unredeemed AH2 N R IH0 D IY1 M D
+unredeemed(2) AH2 N R IY0 D IY1 M D
+unrefined AH2 N R IH0 F AY1 N D
+unrefined(2) AH2 N R IY0 F AY1 N D
+unrefuted AH2 N R IH0 F Y UW1 T IH0 D
+unrefuted(2) AH2 N R IY0 F Y UW1 T IH0 D
 unregistered AH0 N R EH1 JH IH0 S T ER0 D
 unregulated AH0 N R EH1 G Y AH0 L EY2 T IH0 D
-unrehearsed AH2 N R IY0 HH ER1 S T
+unrehearsed AH2 N R IH0 HH ER1 S T
+unrehearsed(2) AH2 N R IY0 HH ER1 S T
 unreimbursed AH0 N R IY2 IH0 M B ER1 S T
 unrein AO1 N R AY0 N
 unrelated AH2 N R IH0 L EY1 T IH0 D
 unrelated(2) AH2 N R IY0 L EY1 T IH0 D
 unreleased AH0 N R IH0 L IY1 S T
-unrelenting AH2 N R IY0 L EH1 N T IH0 NG
-unreliability AH2 N R IY0 L AY2 AH0 B IH1 L AH0 T IY0
+unrelenting AH2 N R IH0 L EH1 N T IH0 NG
+unrelenting(2) AH2 N R IY0 L EH1 N T IH0 NG
+unreliability AH2 N R IH0 L AY2 AH0 B IH1 L AH0 T IY0
+unreliability(2) AH2 N R IY0 L AY2 AH0 B IH1 L AH0 T IY0
 unreliable AH2 N R IH0 L AY1 AH0 B AH0 L
 unreliable(2) AH2 N R IY0 L AY1 AH0 B AH0 L
-unrelieved AH2 N R IY0 L IY1 V D
+unrelieved AH2 N R IH0 L IY1 V D
+unrelieved(2) AH2 N R IY0 L IY1 V D
 unremarkable AH0 N R IH0 M AA1 R K AH0 B AH0 L
 unremarked AH0 N R IH0 M AA1 R K T
 unremitted AH0 N R IH0 M IH1 T IH0 D
@@ -126547,16 +126740,21 @@ unremitting AH2 N R IH0 M IH1 T IH0 NG
 unremitting(2) AH2 N R IY0 M IH1 T IH0 NG
 unrepentant AH2 N R IH0 P EH1 N T AH0 N T
 unrepentant(2) AH2 N R IY0 P EH1 N T AH0 N T
-unreported AH2 N R IY0 P AO1 R T IH0 D
+unreported AH2 N R IH0 P AO1 R T IH0 D
+unreported(2) AH2 N R IY0 P AO1 R T IH0 D
 unrepresentative AH0 N R EH2 P R IH0 Z EH1 N T AH0 T IH0 V
 unrepresented AH0 N R EH2 P R IH0 Z EH1 N T IH0 D
 unrequited AH2 N R IY0 K W AY1 T IH0 D
 unresolved AH0 N R IH0 Z AA1 L V D
-unresponsive AH2 N R IY0 S P AA1 N S IH0 V
+unresponsive AH2 N R IH0 S P AA1 N S IH0 V
+unresponsive(2) AH2 N R IY0 S P AA1 N S IH0 V
 unrest AH0 N R EH1 S T
-unrestrained AH2 N R IY0 S T R EY1 N D
-unrestricted AH2 N R IY0 S T R IH1 K T IH0 D
-unrevised AH0 N R IY0 V AY1 Z D
+unrestrained AH2 N R IH0 S T R EY1 N D
+unrestrained(2) AH2 N R IY0 S T R EY1 N D
+unrestricted AH2 N R IH0 S T R IH1 K T IH0 D
+unrestricted(2) AH2 N R IY0 S T R IH1 K T IH0 D
+unrevised AH2 N R IH0 V AY1 Z D
+unrevised(2) AH0 N R IY0 V AY1 Z D
 unring AH0 N R IH1 NG
 unrivaled AH0 N R AY1 V AH0 L D
 unroll AH2 N R OW1 L
@@ -126573,7 +126771,8 @@ unsalable AH0 N S EY1 L AH0 B AH0 L
 unsaleable AH0 N S EY1 L AH0 B AH0 L
 unsanctioned AH0 N S AE1 NG K SH AH0 N D
 unsanitary AH0 N S AE1 N AH0 T EH2 R IY0
-unsatisfactory AH2 N S AH0 T IH0 S F AE1 K T ER0 IY0
+unsatisfactory AH2 N S AE2 T AH0 S F AE1 K T R IY0
+unsatisfactory(2) AH2 N S AH0 T IH0 S F AE1 K T ER0 IY0
 unsatisfied AH0 N S AE1 T IH0 S F AY2 D
 unsatisfying AH0 N S AE1 T IH0 S F AY2 IH0 NG
 unsaturated AH0 N S AE1 CH ER0 EY2 T IH0 D
@@ -126729,7 +126928,8 @@ unveils AH0 N V EY1 L Z
 unverifiable AH0 N V EH2 R IH0 F AY1 AH0 B AH0 L
 unverified AH0 N V EH1 R IH0 F AY2 D
 unverzagt AO1 N V ER0 Z AO0 G T
-unwanted AH0 N W AO1 N T IH0 D
+unwanted AH2 N W AA1 N T IH0 D
+unwanted(2) AH0 N W AO1 N T IH0 D
 unwarranted AH0 N W AO1 R AH0 N T IH0 D
 unwary AH0 N W EH1 R IY0
 unwashed AH0 N W AA1 SH T
@@ -129212,7 +129412,8 @@ vociferated V AH0 S IH1 F ER0 EY0 T IH0 D
 vociferates V AH0 S IH1 F ER0 EY0 T S
 vociferating V AH0 S IH1 F ER0 EY0 T IH0 NG
 vociferous V OW0 S IH1 F ER0 AH0 S
-vociferously V AH0 S IH1 F ER0 AH0 S L IY0
+vociferously V OW0 S IH1 F ER0 AH0 S L IY0
+vociferously(2) V AH0 S IH1 F ER0 AH0 S L IY0
 vocke V AA1 K
 vocs V AA1 K S
 vodafone V OW1 D AH0 F OW2 N
@@ -134068,7 +134269,7 @@ y'know Y AH0 N OW1
 y's W AY1 Z
 y. W AY1
 y.'s W AY1 Z
-ya Y AA1
+ya Y AH0
 ya'll Y AA1 L
 yaacov Y AA1 K OW2 V
 yabba Y AE1 B AH0
