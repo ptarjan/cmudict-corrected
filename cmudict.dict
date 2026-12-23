@@ -1420,7 +1420,7 @@ adverse AE0 D V ER1 S
 adverse(2) AE1 D V ER2 S
 adverse(3) AH0 D V ER1 S
 adversely AE0 D V ER1 S L IY0
-adversity AE0 D V ER1 S IH0 T IY2
+adversity AE0 D V ER1 S AH0 T IY2
 adversity(2) AH0 D V ER1 S AH0 T IY0
 advert AE1 D V ER0 T
 advertise AE1 D V ER0 T AY2 Z
@@ -1522,7 +1522,7 @@ aeromar EH1 R AH0 M AA0 R
 aeromar(2) EH1 R OW0 M AA0 R
 aeromexico EH2 R OW0 M EH1 K S IH0 K OW2
 aeromexico's EH2 R OW0 M EH1 K S IH0 K OW2 Z
-aeronautic EH2 R OW0 N AA1 T AH0 K
+aeronautic EH2 R OW0 N AA1 T IH0 K
 aeronautical EH2 R OW0 N AO1 T IH0 K AH0 L
 aeronautical(2) EH2 R AH0 N AA1 T IH0 K AH0 L
 aeronauticas EH2 R OW0 N AO1 T IH0 K AH0 S
@@ -3616,8 +3616,8 @@ amerco AH0 M EH1 R K OW0
 amerford EY1 M ER0 F ER0 D
 ameri AH0 M EH1 R IY0
 ameribanc AH0 M EH1 R IH0 B AE2 NG K
-america AH0 M EH1 R AH0 K AH0
-america(2) AH0 M EH1 R IH0 K AH0
+america AH0 M EH1 R IH0 K AH0
+america(2) AH0 M EH1 R AH0 K AH0
 america's AH0 M EH1 R AH0 K AH0 Z
 america's(2) AH0 M EH1 R IH0 K AH0 Z
 american AH0 M EH1 R AH0 K AH0 N
@@ -4049,8 +4049,8 @@ ancira AA0 N S IH1 R AH0
 ancona AA0 NG K OW1 N AH0
 ancrum AE1 NG K R AH0 M
 anctil AE1 NG K T IH0 L
-and AH0 N D
-and(2) AE1 N D
+and AE1 N D
+and(2) AH0 N D
 andal AE1 N D AH0 L
 andalusia AE2 N D AH0 L UW1 ZH AH0
 andalusian AE2 N D AH0 L UW1 ZH AH0 N
@@ -4359,7 +4359,7 @@ anitole AE1 N IH0 T OW0 L
 anixter AE1 N IH0 K S T ER0
 anja AA1 N Y AH0
 anja(2) AA1 N JH AH0
-anjelica AE0 N JH EH1 L AH0 K AH0
+anjelica AE0 N JH EH1 L IH0 K AH0
 ankara AE1 NG K ER0 AH0
 ankara's AE1 NG K ER0 AH0 Z
 ankeney AH0 NG K EH1 N IY0
@@ -7214,7 +7214,7 @@ aversano AA0 V ER0 S AA1 N OW0
 averse AH0 V ER1 S
 aversion AH0 V ER1 ZH AH0 N
 aversions AH0 V ER1 ZH AH0 N Z
-aversive AH0 V ER1 S AH0 V
+aversive AH0 V ER1 S IH0 V
 avert AH0 V ER1 T
 averted AH0 V ER1 T IH0 D
 averting AH0 V ER1 T IH0 NG
@@ -9163,7 +9163,7 @@ basil B AE1 Z AH0 L
 basile B AA1 S AH0 L
 basilia B AA0 S IY1 L IY0 AH0
 basilica B AH0 S IH1 L IH0 K AH0
-basilica(2) B AH0 Z IH1 L AH0 K AH0
+basilica(2) B AH0 Z IH1 L IH0 K AH0
 basilio B AA0 S IY1 L IY0 OW0
 basim B AA0 S IY1 M
 basim's B AA0 S IY1 M Z
@@ -11867,7 +11867,7 @@ biomedical B AY2 OW0 M EH1 D IH0 K AH0 L
 biomedicals B AY2 OW0 M EH1 D IH0 K AH0 L Z
 biomes B AY1 OW2 M Z
 biomet B AY1 OW0 M EH0 T
-biometric B AY2 AH0 M EH1 T R AH0 K
+biometric B AY2 AH0 M EH1 T R IH0 K
 biondi B IY0 AA1 N D IY0
 biondo B IY0 OW1 N D OW0
 biondolillo B IY0 OW0 N D OW0 L IH1 L OW0
@@ -18212,7 +18212,7 @@ canoga K AH0 N OW1 G AH0
 canola K AH0 N OW1 L AH0
 canon K AE1 N AH0 N
 canon's K AE1 N AH0 N Z
-canonic K AH0 N AA1 N AH0 K
+canonic K AH0 N AA1 N IH0 K
 canonical K AH0 N AA1 N IH0 K AH0 L
 canonico K AA0 N OW0 N IY1 K OW0
 canonie K AE1 N AH0 N IY0
@@ -21264,9 +21264,9 @@ chirco K IH1 R K OW0
 chirico K IH0 R IY1 K OW0
 chiron K AY1 R AH0 N
 chiron's K AY1 R AH0 N Z
-chiropractic K AY2 R OW0 P R AE1 K T IH0 K
+chiropractic K AY2 R AH0 P R AE1 K T IH0 K
 chiropractor K AY1 R AH0 P R AE2 K T ER0
-chiropractor's K AY1 R OW0 P R AE2 K T ER0 Z
+chiropractor's K AY1 R AH0 P R AE2 K T ER0 Z
 chiropractors K AY1 R AH0 P R AE2 K T ER0 Z
 chirp CH ER1 P
 chirping CH ER1 P IH0 NG
@@ -23853,7 +23853,7 @@ companywide K AH1 M P AH0 N IY0 W AY2 D
 compaore K AA2 M P AH0 AO1 R IY0
 compaq K AA1 M P AE2 K
 compaq's K AA1 M P AE2 K S
-comparability K AA2 M P ER0 AH0 B IH1 L IH0 T IY2
+comparability K AA2 M P ER0 AH0 B IH1 L AH0 T IY2
 comparable K AA1 M P ER0 AH0 B AH0 L
 comparable(2) K AH0 M P EH1 R AH0 B AH0 L
 comparable(3) K AA1 M P R AH0 B AH0 L
@@ -29659,7 +29659,7 @@ deductibles D IH0 D AH1 K T AH0 B AH0 L Z
 deducting D IH0 D AH1 K T IH0 NG
 deduction D IH0 D AH1 K SH AH0 N
 deductions D IH0 D AH1 K SH AH0 N Z
-deductive D IH0 D AH1 K T AH0 V
+deductive D IH0 D AH1 K T IH0 V
 deductively D IH0 D AH1 K T AH0 V L IY0
 deducts D IH0 D AH1 K T S
 dee D IY1
@@ -31827,7 +31827,7 @@ diablo D IY2 AE1 B L OW0
 diablo(2) D AY2 AE1 B L OW0
 diabolical D AY2 AH0 B AA1 L IH0 K AH0 L
 diaconate D AY0 AE1 K AH0 N AH0 T
-diacritic D AY2 AH0 K R IH1 T AH0 K
+diacritic D AY2 AH0 K R IH1 T IH0 K
 diacritical D AY2 AH0 K R IH1 T IH0 K AH0 L
 diacritics D AY2 AH0 K R IH1 T AH0 K S
 diadem D AY1 AH0 D EH2 M
@@ -34254,8 +34254,8 @@ doorbell D AO1 R B EH2 L
 doordarshan D UW2 R D AA1 R SH AH0 N
 doorenbos D UH1 R EH0 N B OW1 S
 doorkeeper D AO1 R K IY2 P ER0
-doorknob D UW1 R N AA0 B
-doorknobs D UW1 R N AA0 B Z
+doorknob D AO1 R N AA2 B
+doorknobs D AO1 R N AA2 B Z
 doorman D AO1 R M AE2 N
 doormat D AO1 R M AE2 T
 doormats D AO1 R M AE2 T S
@@ -48930,7 +48930,7 @@ glycine(2) G L AY1 S AH0 N
 glycogen G L AY1 K AH0 JH IH0 N
 glycol G L AY1 K AO2 L
 glycol(2) G L AY1 K OW2 L
-glycolic G L AY0 K AO1 L AH0 K
+glycolic G L AY0 K AO1 L IH0 K
 glycomed G L AY1 K OW2 M D
 glycomed(2) G L AY1 K OW0 M EH2 D
 glycoside G L AY1 K AH0 S AY2 D
@@ -56527,7 +56527,7 @@ homemaker HH OW1 M M EY2 K ER0
 homemakers HH OW1 M M EY2 K ER0 Z
 homemaking HH OW1 M M EY2 K IH0 NG
 homen HH OW1 M AH0 N
-homeopathic HH OW2 M IY0 OW0 P AE1 TH AH0 K
+homeopathic HH OW2 M IY0 OW0 P AE1 TH IH0 K
 homeopathy HH OW2 M IY0 AA1 P AH0 TH IY0
 homeostasis HH OW2 M IY0 OW0 S T EY1 S AH0 S
 homeostatic HH OW2 M IY0 OW0 S T AE1 T IH0 K
@@ -58026,8 +58026,8 @@ huster HH AH1 S T ER0
 hustings HH AH1 S T IH0 NG Z
 hustle HH AH1 S AH0 L
 hustled HH AH1 S AH0 L D
-hustler HH AH1 S AH0 L ER0
-hustler(2) HH AH1 S L ER0
+hustler HH AH1 S L ER0
+hustler(2) HH AH1 S AH0 L ER0
 hustlers HH AH1 S AH0 L ER0 Z
 hustlers(2) HH AH1 S L ER0 Z
 hustles HH AH1 S AH0 L Z
@@ -58502,8 +58502,8 @@ identifies AY0 D EH1 N T AH0 F AY2 Z
 identify AY0 D EH1 N T AH0 F AY2
 identifying AY0 D EH1 N T AH0 F AY2 IH0 NG
 identikit AY0 D EH1 N T IH0 K IH2 T
-identities AY0 D EH1 N T IH0 T IY2 Z
-identity AY0 D EH1 N T IH0 T IY2
+identities AY0 D EH1 N T AH0 T IY2 Z
+identity AY0 D EH1 N T AH0 T IY2
 ideological AY2 D IY0 AH0 L AA1 JH IH0 K AH0 L
 ideologically AY2 D IY0 AH0 L AA1 JH IH0 K L IY0
 ideologies AY2 D IY0 AA1 L AH0 JH IY0 Z
@@ -58520,7 +58520,7 @@ idiom IH1 D IY0 AH0 M
 idiomatic IH2 D IY0 AH0 M AE1 T IH0 K
 idioms IH1 D IY0 AH0 M Z
 idiopath IH1 D IY0 OW0 P AE2 TH
-idiopathic IH2 D IY0 OW0 P AE1 TH AH0 K
+idiopathic IH2 D IY0 OW0 P AE1 TH IH0 K
 idiosyncrasies IH2 D IY0 OW0 S IH1 NG K R AH0 S IY2 Z
 idiosyncrasy IH2 D IY0 OW0 S IH1 NG K R AH0 S IY2
 idiosyncratic IH2 D IY0 OW0 S IH2 NG K R AE1 T IH0 K
@@ -59780,14 +59780,14 @@ inference IH1 N F ER0 AH0 N S
 inferences IH1 N F ER0 EH2 N S IH0 Z
 inferential IH2 N F ER0 EH1 N SH AH0 L
 inferior IH2 N F IH1 R IY0 ER0
-inferiority IH2 N F IH0 R IY0 AO1 R IH0 T IY2
+inferiority IH2 N F IH0 R IY0 AO1 R AH0 T IY2
 infernal IH2 N F ER1 N AH0 L
 inferno IH2 N F ER1 N OW2
 inferred IH2 N F ER1 D
 inferring IH2 N F ER1 IH0 NG
 infers IH2 N F ER1 Z
 infertile IH2 N F ER1 T AH0 L
-infertility IH2 N F ER0 T IH1 L IH0 T IY2
+infertility IH2 N F ER0 T IH1 L AH0 T IY2
 infest IH2 N F EH1 S T
 infestation IH2 N F EH1 S T EY1 SH AH0 N
 infestations IH2 N F EH2 S T EY1 SH AH0 N Z
@@ -60988,7 +60988,7 @@ intransigent IH2 N T R AE1 N S AH0 JH AH0 N T
 intransigent(2) IH2 N T R AE1 N Z AH0 JH AH0 N T
 intraocular IH2 N T R AH0 AA1 K Y UW0 L ER0
 intraparty IH1 N T R AH0 P AA2 R T IY0
-intraspecific IH2 N T R AH0 S P AH0 S IH1 F AH0 K
+intraspecific IH2 N T R AH0 S P AH0 S IH1 F IH0 K
 intrastate IH2 N T R AH0 S T EY1 T
 intrauterine IH2 N T R AH0 Y UW1 T ER0 IH0 N
 intravenous IH2 N T R AH0 V IY1 N AH0 S
@@ -61492,7 +61492,7 @@ isenhour AY1 Z AH0 N AW2 R
 isenhower AY1 Z AH0 N HH AW2 ER0
 isensee AY1 Z AH0 N S IY2
 isentrope AY1 Z AH0 N T R OW2 P
-isentropic AY2 Z AH0 N T R AA1 P AH0 K
+isentropic AY2 Z AH0 N T R AA1 P IH0 K
 iser AY1 Z ER0
 isetan IH1 S IH0 T AH0 N
 isgrigg IH2 S G R IH1 G
@@ -61568,7 +61568,7 @@ isoda IY2 S OW1 D AH0
 isoelectronic AY2 S OW0 IH0 L EH0 K T R AA1 N IH0 K
 isoelectronic(2) AY2 S OW0 IY0 L EH0 K T R AA1 N IH0 K
 isoetec AY1 S OW0 T EH2 K
-isogenic AY2 S OW0 JH EH1 N AH0 K
+isogenic AY2 S OW0 JH EH1 N IH0 K
 isola AY0 S AA1 L AH0
 isolate AY1 S AH0 L EY2 T
 isolated AY1 S AH0 L EY2 T IH0 D
@@ -62181,8 +62181,8 @@ japan's JH AH0 P AE1 N Z
 japanese JH AE2 P AH0 N IY1 Z
 japanimation JH AH0 P AE1 N IH0 M EY1 SH AH0 N
 japans JH AH0 P AE1 N Z
-japonica JH AH0 P AA1 N AH0 K AH0
-japonica(2) JH AH0 P AA1 N IH0 K AH0
+japonica JH AH0 P AA1 N IH0 K AH0
+japonica(2) JH AH0 P AA1 N AH0 K AH0
 japs JH AE1 P S
 jaqua Y AE1 K W AH0
 jaquay ZH AH0 K EY1
@@ -70541,7 +70541,7 @@ lexicons L EH1 K S IH0 K AA2 N Z
 lexie L EH1 K S IY0
 lexine L EH1 K S AY0 N
 lexington L EH1 K S IH0 NG T AH0 N
-lexiphonic L EH0 K S AH0 F AO1 N AH0 K
+lexiphonic L EH0 K S AH0 F AO1 N IH0 K
 lexis L EH1 K S IH0 S
 lexmark L EH1 K S M AA2 R K
 lexus L EH1 K S AH0 S
@@ -72637,7 +72637,7 @@ lubricated L UW1 B R AH0 K EY2 T IH0 D
 lubricating L UW1 B R AH0 K EY2 T IH0 NG
 lubrication L UW2 B R IH0 K EY1 SH AH0 N
 lubricious L UW0 B R IH1 SH AH0 S
-lubricity L UW0 B R IH1 S IH0 T IY2
+lubricity L UW0 B R IH1 S AH0 T IY2
 lubrizol L UW1 B R IH0 Z AA0 L
 luby L UW1 B IY0
 luc L UW1 K
@@ -73177,7 +73177,7 @@ lymph L IH1 M F
 lymphadenopathy L IH0 M F AE2 D AH0 N AA1 P AH0 TH IY0
 lymphatic L IH2 M F AE1 T IH0 K
 lymphoblast L IH1 M F AH0 B L AE2 S T
-lymphoblastic L IH2 M F AH0 B L AE1 S T AH0 K
+lymphoblastic L IH2 M F AH0 B L AE1 S T IH0 K
 lymphocyte L IH1 M F AH0 S AY2 T
 lymphocytes L IH1 M F AH0 S AY2 T S
 lymphoid L IH1 M F OY2 D
@@ -74046,7 +74046,7 @@ majik M AE1 JH IH0 K
 majka M AY1 K AH0
 majkowski M AY0 K AO1 F S K IY0
 majnoon M AE2 JH N UW1 N
-majolica M AH0 JH AO1 L AH0 K AH0
+majolica M AH0 JH AO1 L IH0 K AH0
 major M EY1 JH ER0
 major's M EY1 JH ER0 Z
 majorca M AY0 AO1 R K AH0
@@ -78240,7 +78240,7 @@ menstrual M EH1 N S T R UW0 AH0 L
 menstrual(2) M EH1 N S T R AH0 L
 menstruate M EH1 N S T R UW0 EY2 T
 menstruation M EH2 N S T R UW0 EY1 SH AH0 N
-menswear M EH1 N Z W EY2 R
+menswear M EH1 N Z W EH2 R
 mental M EH1 N T AH0 L
 mentality M EH0 N T AE1 L AH0 T IY0
 mentality(2) M EH0 N T AE1 L IH0 T IY0
@@ -83476,7 +83476,7 @@ nauseating N AO1 ZH IY0 EY2 T IH0 NG
 nauseous N AO1 SH AH0 S
 nauss N AO1 S
 nauta N AA0 UW1 T AH0
-nautica N AO1 T AH0 K AH0
+nautica N AO1 T IH0 K AH0
 nautical N AO1 T IH0 K AH0 L
 nautilus N AO1 T AH0 L AH0 S
 nautilus's N AO1 T AH0 L AH0 S IH0 Z
@@ -84417,7 +84417,7 @@ nfl EH1 N EH2 F EH1 L
 ng EH1 NG
 ng(2) IH1 NG
 ngai G AY1
-ngai(2) EH0 NG G AY1
+ngai(2) EH0 N G AY1
 ngema EH0 NG G EH1 M AA0
 nghi G IY1
 nghi(2) EH0 N G IY1
@@ -87161,8 +87161,8 @@ oliva OW0 L IY1 V AH0
 olivares OW0 L IY0 V AA1 R EH0 S
 olivarez OW0 L IY0 V AA1 R EH0 Z
 olivas OW0 L IY1 V AA0 Z
-olive AA1 L AH0 V
-olive(2) AA1 L IH0 V
+olive AA1 L IH0 V
+olive(2) AA1 L AH0 V
 oliveira AA2 L IH0 V EY1 R AH0
 oliver AA1 L AH0 V ER0
 oliver(2) AA1 L IH0 V ER0
@@ -88148,7 +88148,7 @@ osmond AA1 Z M AH0 N D
 osmond(2) AA1 S M AH0 N D
 osmonds AO1 Z M AH0 N D Z
 osmosis AA2 Z M OW1 S IH0 S
-osmotic AA0 Z M AA1 T AH0 K
+osmotic AA0 Z M AA1 T IH0 K
 osmun AA1 Z M AH0 N
 osmund AA1 Z M AH0 N D
 osmund(2) AA1 S M AH0 N D
@@ -88914,7 +88914,7 @@ overproduction OW1 V ER0 P R AH0 D AH1 K SH AH0 N
 overprotect OW2 V ER0 P R AH0 T EH1 K T
 overprotected OW2 V ER0 P R AH0 T EH1 K T IH0 D
 overprotection OW2 V ER0 P R AH0 T EH1 K SH AH0 N
-overprotective OW2 V ER0 P R AH0 T EH1 K T AH0 V
+overprotective OW2 V ER0 P R AH0 T EH1 K T IH0 V
 overqualified OW1 V ER0 K W AA2 L AH0 F AY2 D
 overqualify OW1 V ER0 K W AA2 L IH0 F AY2
 overran OW1 V ER0 R AE1 N
@@ -91602,7 +91602,7 @@ percolators P ER1 K AH0 L EY2 T ER0 Z
 percs P ER1 K S
 percussion P ER0 K AH1 SH AH0 N
 percussionist P ER0 K AH1 SH AH0 N IH0 S T
-percussive P ER0 K AH1 S AH0 V
+percussive P ER0 K AH1 S IH0 V
 percutaneous P ER0 K Y UW0 T EY1 N IY0 AH0 S
 percy P ER1 S IY0
 percy's P ER1 S IY0 Z
@@ -92486,7 +92486,7 @@ philanthropist F AH0 L AE1 N TH R AH0 P IH0 S T
 philanthropist(2) F IH0 L AE1 N TH R AH0 P IH0 S T
 philanthropists F IH0 L AE1 N TH R AH0 P IH0 S T S
 philanthropy F IH0 L AE1 N TH R AH0 P IY0
-philatelic F IH0 L AH0 T EH1 L AH0 K
+philatelic F IH0 L AH0 T EH1 L IH0 K
 philatelist F IH0 L AE1 T AH0 L IH0 S T
 philately F IH0 L AE1 T AH0 L IY0
 philbeck F IH1 L B EH2 K
@@ -95223,7 +95223,7 @@ prague's P R AA1 G Z
 prahl P R AA1 L
 prairie P R EH1 R IY0
 prairie's P R EH1 R IY0 Z
-prairies P R EY1 R IY0 Z
+prairies P R EH1 R IY0 Z
 praise P R EY1 Z
 praised P R EY1 Z D
 praises P R EY1 Z IH0 Z
@@ -96203,7 +96203,7 @@ proactive P R OW2 AE1 K T IH0 V
 proactively P R OW2 AE1 K T IH0 V L IY2
 prob P R AA1 B
 proba P R OW1 B AA0
-probabilistic P R AA2 B AH0 B IH0 L IH1 S T AH0 K
+probabilistic P R AA2 B AH0 B IH0 L IH1 S T IH0 K
 probabilistically P R AA2 B AH0 B IH0 L IH1 S T AH0 K L IY0
 probabilities P R AA2 B AH0 B IH1 L AH0 T IY2 Z
 probability P R AA2 B AH0 B IH1 L AH0 T IY2
@@ -99061,8 +99061,8 @@ rattigan R AE1 T IH0 G AH0 N
 rattigan's R AE1 T IH0 G AH0 N Z
 rattle R AE1 T AH0 L
 rattled R AE1 T AH0 L D
-rattler R AE1 T AH0 L ER0
-rattler(2) R AE1 T L ER0
+rattler R AE1 T L ER0
+rattler(2) R AE1 T AH0 L ER0
 rattles R AE1 T AH0 L Z
 rattlesnake R AE1 T AH0 L S N EY2 K
 rattlesnakes R AE1 T AH0 L S N EY2 K S
@@ -99362,8 +99362,8 @@ reallocated R IY2 AE1 L AH0 K EY2 T IH0 D
 reallocating R IY0 AE1 L AH0 K EY2 T IH0 NG
 reallocation R IY0 AE2 L AH0 K EY1 SH AH0 N
 reallowance R IY1 AH0 L AW1 AH0 N S
-really R IH1 L IY0
-really(2) R IY1 L IY0
+really R IY1 L IY0
+really(2) R IH1 L IY0
 realm R EH1 L M
 realms R EH1 L M Z
 realmuto R IY0 AE0 L M UW1 T OW0
@@ -101638,8 +101638,8 @@ reptile R EH1 P T AY0 L
 reptiles R EH1 P T AY0 L Z
 reptilian R EH0 P T IH1 L Y AH0 N
 reptilians R EH0 P T IH1 L Y AH0 N Z
-republic R IY0 P AH1 B L AH0 K
-republic(2) R IY0 P AH1 B L IH0 K
+republic R IY0 P AH1 B L IH0 K
+republic(2) R IY0 P AH1 B L AH0 K
 republic's R IY0 P AH1 B L IH0 K S
 republica R IH0 P AH1 B L IH0 K AH0
 republican R IH0 P AH1 B L IH0 K AH0 N
@@ -109829,8 +109829,8 @@ settlement's S EH1 T AH0 L M AH0 N T S
 settlements S EH1 T AH0 L M AH0 N T S
 settlemire S EH1 T AH0 L M AY2 R
 settlemyre S EH1 T AH0 L M AY2 R
-settler S EH1 T AH0 L ER0
-settler(2) S EH1 T L ER0
+settler S EH1 T L ER0
+settler(2) S EH1 T AH0 L ER0
 settlers S EH1 T L ER0 Z
 settlers(2) S EH1 T AH0 L ER0 Z
 settlers' S EH1 T L ER0 Z
@@ -111737,8 +111737,8 @@ silguero S IY0 L G EH1 R OW0
 silhouette S IH2 L AH0 W EH1 T
 silhouetted S IH2 L AH0 W EH1 T IH0 D
 silhouettes S IH2 L AH0 W EH1 T S
-silica S IH1 L AH0 K AH0
-silica(2) S IH1 L IH0 K AH0
+silica S IH1 L IH0 K AH0
+silica(2) S IH1 L AH0 K AH0
 silicate S IH1 L AH0 K AH0 T
 silicate(2) S IH1 L AH0 K EY2 T
 silicates S IH1 L AH0 K AH0 T S
@@ -117662,7 +117662,7 @@ stupid S T UW1 P AH0 D
 stupid(2) S T UW1 P IH0 D
 stupider S T UW1 P IH0 D ER0
 stupidest S T UW1 P IH0 D IH0 S T
-stupidity S T UW0 P IH1 D IH0 T IY2
+stupidity S T UW0 P IH1 D AH0 T IY2
 stupidly S T UW1 P AH0 D L IY0
 stupka S T AH1 P K AA2
 stupor S T UW1 P ER0
@@ -118318,7 +118318,7 @@ sums S AH1 M Z
 sumter S AH1 M T ER0
 sun S AH1 N
 sun's S AH1 N Z
-sunamerica S AH1 N AH0 M EH1 R AH0 K AH0
+sunamerica S AH1 N AH0 M EH1 R IH0 K AH0
 sunau S UW1 N AW0
 sunbath S AH1 N B AE2 TH
 sunbathe S AH1 N B EY2 DH
@@ -120765,7 +120765,7 @@ telenet T EH1 L AH0 N EH2 T
 teleological T IY2 L IY0 AH0 L AO1 JH IH0 K AH0 L
 teleology T IY2 L IY0 AO1 L AH0 JH IY0
 telepath T EH1 L AH0 P AE2 TH
-telepathic T EH2 L AH0 P AE1 TH AH0 K
+telepathic T EH2 L AH0 P AE1 TH IH0 K
 telepathy T AH0 L EH1 P AH0 TH IY0
 telephone T EH1 L AH0 F OW2 N
 telephone's T EH1 L AH0 F OW2 N Z
@@ -127106,7 +127106,7 @@ uthe AH1 DH
 uthe(2) AH1 TH
 uther Y UW1 TH ER0
 uther(2) AH1 DH ER0
-utica Y UW1 T AH0 K AH0
+utica Y UW1 T IH0 K AH0
 utica(2) Y UW1 T IY0 K AH0
 utilicorp Y UW0 T IH1 L AH0 K AO0 R P
 utilicorp(2) Y UW0 T IH1 L AH0 K AO0 R
@@ -133772,8 +133772,8 @@ wrested R EH1 S T IH0 D
 wresting R EH1 S T IH0 NG
 wrestle R EH1 S AH0 L
 wrestled R EH1 S AH0 L D
-wrestler R EH1 S AH0 L ER0
-wrestler(2) R EH1 S L ER0
+wrestler R EH1 S L ER0
+wrestler(2) R EH1 S AH0 L ER0
 wrestlers R EH1 S L ER0 Z
 wrestlers(2) R EH1 S AH0 L ER0 Z
 wrestles R EH1 S AH0 L Z
@@ -134628,8 +134628,9 @@ you Y UW1
 you'd Y UW1 D
 you'd(2) Y UH1 D
 you'll Y UW1 L
-you're Y UH1 R
-you're(2) Y UW1 R
+you're Y AO1 R
+you're(2) Y UH1 R
+you're(3) Y UW1 R
 you've Y UW1 V
 youell Y UW1 AH0 L
 youghal Y AO1 L
@@ -134674,16 +134675,15 @@ your Y AO1 R
 your(2) Y UH1 R
 youree Y AO0 R IY1
 youri Y UH1 R IY0
-yours Y UH1 R Z
-yours(2) Y AO1 R Z
-yours(3) Y ER0 Z
-yourself Y ER0 S EH1 L F
+yours Y AO1 R Z
+yours(2) Y UH1 R Z
+yourself Y AO0 R S EH1 L F
 yourself(2) Y UH0 R S EH1 L F
-yourself(3) Y AO0 R S EH1 L F
+yourself(3) Y ER0 S EH1 L F
 yourselfer Y AO2 R S EH1 L F ER0
 yourselfers Y AO2 R S EH1 L F ER0 Z
-yourselves Y UH0 R S EH1 L V Z
-yourselves(2) Y AO0 R S EH1 L V Z
+yourselves Y AO0 R S EH1 L V Z
+yourselves(2) Y UH0 R S EH1 L V Z
 yous Y UW1 Z
 youse Y UW1 Z
 yousef Y UW1 S EH0 F
