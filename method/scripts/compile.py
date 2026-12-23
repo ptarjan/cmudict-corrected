@@ -1,11 +1,12 @@
 """Compiles the data file of corrections that both Ingglish and cmudict-corrected use.
 
-    compile.py HAND.tsv REVIEW.tsv OUT.tsv     HAND.tsv and REVIEW.tsv are hand.tsv and review.tsv in this repo, OUT.tsv is packages/dictionary/scripts/corrections.tsv in the Ingglish repo
+    compile.py HAND.tsv REVIEW.tsv LATER.tsv OUT.tsv     the first three are hand.tsv, review.tsv and later.tsv in this repo, OUT.tsv is packages/dictionary/scripts/corrections.tsv in the Ingglish repo
 
 Reads HAND.tsv (words corrected by hand) and the result folder of every finished read-through: batches/
 and, once it exists, second/. A read-through was judged against the published pronunciations, hand
 corrections included, so where a word is in both its pronunciations are the read-through's. REVIEW.tsv
-(turned-down fixes that a review used after all) came last, so its pronunciations are final.
+(turned-down fixes that a review used after all) overrides both. LATER.tsv (words corrected by hand
+after all of that) came last, so its rows replace whatever the others say.
 
 Columns: word, its final pronunciations, how the mistake was found, what confirmed the fix, why.
 """
@@ -63,18 +64,20 @@ def compile_rows():
         row[0] = prons
         for column, value in zip(row[1:], ('review', 'review', why)):
             column.append(value)
+    for w, prons, why in read(sys.argv[3])[1:]:
+        rows[w] = [prons, ['hand'], ['hand'], [why]]
     return {w: (prons, ', '.join(dict.fromkeys(how)), unique(by), unique(why))
             for w, (prons, how, by, why) in rows.items()}
 
 
 def main():
     rows = compile_rows()
-    with open(sys.argv[3] + '.part', 'w') as f:
+    with open(sys.argv[4] + '.part', 'w') as f:
         f.write('word\tpronunciations\tfound by\tconfirmed by\twhy\n')
         for w in sorted(rows):
             f.write('\t'.join((w, *rows[w])) + '\n')
-    os.replace(sys.argv[3] + '.part', sys.argv[3])
-    print(len(rows), 'words,', len(EXCLUDED), 'excluded,', os.path.getsize(sys.argv[3]) // 1024, 'KB')
+    os.replace(sys.argv[4] + '.part', sys.argv[4])
+    print(len(rows), 'words,', len(EXCLUDED), 'excluded,', os.path.getsize(sys.argv[4]) // 1024, 'KB')
 
 
 if __name__ == '__main__':

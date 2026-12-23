@@ -26,7 +26,7 @@ The rules skip these words, which they would make worse: `avant-garde`, `cloggin
 
 ## 2. Words fixed by hand
 
-75 words, in [`hand.tsv`](hand.tsv) with the reason for each. The AI readers later changed seven of them further.
+75 words, in [`hand.tsv`](hand.tsv) with the reason for each. The AI readers later changed seven of them further. Words corrected by hand after the readings are in [`later.tsv`](later.tsv), which overrides everything else.
 
 ## 3. Words fixed by AI readers
 
@@ -181,4 +181,4 @@ Run them from an empty folder, in this order:
 4. `merge.py choices` writes the second reader's questions, using `fixes.py`. Have it answer them.
 5. `merge.py` applies the rule.
 6. `second_look.py write` writes the batches of the second look. Repeat steps 4 and 5 with `--dir second`.
-7. `compile.py hand.tsv review.tsv corrections.tsv` joins everything into [the list of corrections](https://github.com/ptarjan/ingglish/blob/main/packages/dictionary/scripts/corrections.tsv), which `export-cmudict.ts` applies to CMUdict.
+7. `compile.py hand.tsv review.tsv later.tsv corrections.tsv` joins everything into [the list of corrections](https://github.com/ptarjan/ingglish/blob/main/packages/dictionary/scripts/corrections.tsv), which `export-cmudict.ts` applies to CMUdict.
